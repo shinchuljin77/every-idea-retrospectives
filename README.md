@@ -1,8 +1,8 @@
 # Every Idea · 기록에서 아이디어 찾기
 
-**EI Free 2.5** · Type `/ei` with dated, anonymous notes from the last seven days, including today. When the evidence supports a change, the first result is one practical improvement idea with its source. Otherwise EI explains what is missing.
+**EI Free 2.6** · Type `/ei` with dated, anonymous notes from the last seven days, including today. See all distinct ideas first, then the frustrations behind them, including issues with no solution yet. A star highlights a promising difference within your notes only. Ask for details by ID.
 
-**무료판에서 아이디어 찾기** · `/ei`와 함께 오늘까지 7일 동안 있었던 일을 날짜와 함께 익명으로 적어 주세요. 불편하다고 쓰지 않아도 두 번 하는 일이나 이미 쓰는 요령에서 개선 아이디어 한 가지를 찾아 먼저 보여 줍니다. 근거가 부족하면 무엇을 더 알아야 하는지 알려 줍니다.
+**무료판에서 아이디어 찾기** · `/ei`와 함께 오늘까지 7일 동안 있었던 일을 날짜와 함께 익명으로 적어 주세요. 내가 떠올린 아이디어와 AI가 제안한 개선안을 구분해 모두 보여 준 뒤, 아직 해결하지 못한 불편까지 정리합니다. 같은 제안은 근거를 모아 한 번만 보여 주고, 같은 불편의 다른 해결책은 각각 남깁니다. ★는 내 기록에서 기존 방식과 다른 점이 뚜렷한 후보입니다. 시장 독창성은 확인하지 않습니다. 긴 목록은 ‘이어하기’, 자세한 설명은 ‘I2 자세히’처럼 요청하세요.
 
 **Chat handoff** · Copy the short recap after a full review or experiment plan to resume later. No automatic file saving.
 
@@ -44,7 +44,7 @@ Possible first idea: add a test-account readiness check before review handoff. T
 
 | Request | What you get |
 | --- | --- |
-| /ei | One grounded idea first, then evidence and priorities |
+| /ei | All supported ideas, then all difficulties and their sources |
 | /EI summary | Observations and gaps, without ranking |
 | /EI field-check | A hidden assumption and a test that could disprove it |
 | Every Idea kit 1 | A measurement card for problem 1, plus a trial if you supply a change |
@@ -71,7 +71,7 @@ No scripts, dependencies or accounts beyond your chosen assistant are required. 
 
 **EI 무료판**은 무료로 사용하고 자신이 쓸 사본을 수정할 수 있습니다. 유료판 EI Pro는 별도로 출시할 계획이며 자동 전환이나 자동 청구는 없습니다. 기존 사본에는 당시의 조건이 유지됩니다. [무료판 사용 조건](ei/LICENSE.md)을 확인하세요.
 
-This is the maintainer's public retrospective edition of Every Idea 2.5. It uses supplied notes only. It omits private history connectors, scoring automation and prototype execution. It does not claim validated business outcomes. Free to use and modify locally under the [custom terms](ei/LICENSE.md). Separate redistribution or sale requires permission. [Origin and changes](ei/NOTICE.md).
+This is the maintainer's public retrospective edition of Every Idea 2.6. It uses supplied notes only. It omits private history connectors, scoring automation and prototype execution. It does not claim validated business outcomes. Free to use and modify locally under the [custom terms](ei/LICENSE.md). Separate redistribution or sale requires permission. [Origin and changes](ei/NOTICE.md).
 
 ## Verify EI Free · 공식 배포본 확인
 
@@ -79,7 +79,7 @@ Start at **[shinchuljin77/every-idea-retrospectives](https://github.com/shinchul
 
 **공식 주소를 먼저 확인하세요.** 주소창에서 소유자와 저장소 이름을 대조하세요. 무료판은 이 설명서를 포함한 문서 5개로 구성됩니다. 별도 설치 프로그램, 결제, 비밀번호나 API 키를 요구하지 않습니다. 출처 문구를 복사한 사본이 공식판임을 보장하지 않습니다. 허용된 포크와 독자 개발은 존중합니다.
 
-[Fixed source for the four files below · 아래 네 파일의 기준본](https://github.com/shinchuljin77/every-idea-retrospectives/tree/2d15ed7a8452e07ce185e418f0d26134a9589b95) · [Report suspected impersonation · 사칭 의심 제보](https://github.com/shinchuljin77/every-idea-retrospectives/issues)
+[Fixed source for the four files below · 아래 네 파일의 기준본](https://github.com/shinchuljin77/every-idea-retrospectives/tree/07ea4b5d7289419f8cba68f1794d52001184d056) · [Report suspected impersonation · 사칭 의심 제보](https://github.com/shinchuljin77/every-idea-retrospectives/issues)
 
 Compare the extracted files from GitHub's **Download ZIP** before editing. In PowerShell, run the following from the extracted folder. Compare against the official repository, not a checksum supplied by a third party. A match confirms file content only. These files have no separate creator signature.
 
@@ -91,7 +91,7 @@ Get-FileHash -Algorithm SHA256 -LiteralPath .\EXAMPLES.md, .\ei\LICENSE.md, .\ei
 
 | File | SHA-256 |
 |---|---|
-| EXAMPLES.md | bffd3ac837e515e0d066db0d23127f4ab7bd42887b0bcbecdd897f45f6d32732 |
+| EXAMPLES.md | ef5376d90b71163b2b098b09a9e575bfabea814a284b5ca2663dc4e8a175949b |
 | ei/LICENSE.md | e7f06e6fd04bb3bd88d1a5f51127c57bcf4194d871105a824ddc7f58b1c31352 |
-| ei/NOTICE.md | 79ce41bc9ecec27a8e107f15bda644c0f39bc4edef60aeee2ec629471666ea9d |
-| ei/SKILL.md | b0b5acdcbd3812f45112ca67129ea818c4ae7e456a090360d821690d1cf2d32c |
+| ei/NOTICE.md | 38b0e0e363c677d266d31003681d6e5b5c183c6ca23eaed407a5430c0e7629a4 |
+| ei/SKILL.md | bbbbef1e6572eb24141a78f06658ac97d1aec85e716ce84570767b7fe7f6e302 |
