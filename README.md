@@ -1,8 +1,10 @@
-# Every Idea · 기록에서 아이디어 찾기
+# Every Idea · 일상의 불편에서 시험할 아이디어 찾기
 
-**EI Free 2.6** · Type `/ei` with dated, anonymous notes from the last seven days, including today. See all distinct ideas first, then the frustrations behind them, including issues with no solution yet. A star highlights a promising difference within your notes only. Ask for details by ID.
+**EI Free 2.6** · Type `/ei` with dated, anonymous notes from the last seven days, including today. Turn everyday frustrations into testable ideas. See every distinct idea and its check, then review what happened and which idea to try first. A star highlights a promising difference within your notes only. Ask for details by ID.
 
-**무료판에서 아이디어 찾기** · `/ei`와 함께 오늘까지 7일 동안 있었던 일을 날짜와 함께 익명으로 적어 주세요. 내가 떠올린 아이디어와 AI가 제안한 개선안을 구분해 모두 보여 준 뒤, 아직 해결하지 못한 불편까지 정리합니다. 같은 제안은 근거를 모아 한 번만 보여 주고, 같은 불편의 다른 해결책은 각각 남깁니다. ★는 내 기록에서 기존 방식과 다른 점이 뚜렷한 후보입니다. 시장 독창성은 확인하지 않습니다. 긴 목록은 ‘이어하기’, 자세한 설명은 ‘I2 자세히’처럼 요청하세요.
+**일상에서 아이디어를 찾고 무엇부터 시험할지 정합니다.** · `/ei`와 함께 오늘까지 7일 동안 있었던 일을 날짜와 함께 익명으로 적어 주세요. 각 아이디어에 비교 조건, 확인할 변화, 성공과 중단 기준을 붙입니다. 회고에서 반복 횟수와 실제 영향을 살펴 먼저 시험할 후보와 이유를 알려 줍니다.
+
+내가 떠올린 아이디어와 AI가 제안한 개선안을 구분해 모두 보여 준 뒤, 아직 해결하지 못한 불편까지 정리합니다. 같은 제안은 근거를 모아 한 번만 보여 주고, 같은 불편의 다른 해결책은 각각 남깁니다. ★는 내 기록에서 기존 방식과 다른 점이 뚜렷한 후보입니다. 시장 독창성은 확인하지 않습니다. 긴 목록은 ‘이어하기’, 자세한 설명은 ‘I2 자세히’처럼 요청하세요.
 
 **Chat handoff** · Copy the short recap after a full review or experiment plan to resume later. No automatic file saving.
 
@@ -24,6 +26,12 @@ While taking part in South Korea’s **모두의 창업** entrepreneurship progr
 
 **날짜 입력 예시** · 같은 날 발생한 일은 “아래 두 건은 모두 어제 발생했습니다”라고 한 번만 적어도 됩니다. 대화를 저장한 날짜는 사건 날짜가 아닙니다. 최근 기록이 한 건이면 그 한 건만 정리합니다. 기간 안에 해당하는 기록이 없으면 기간과 제외 건수만 표시합니다. 원본을 삭제하지 않습니다.
 
+### 직접 해 보기
+
+> /ei 어제 집에서 열쇠를 찾느라 10분 늦었고 오늘도 8분 늦었어. 현관에 열쇠함을 두면 어떨까? 오늘은 장보기 목록도 집에 두고 왔어. 휴대폰 메모를 써 볼까?
+
+**먼저 시험할 후보 예시** · 열쇠함부터 권합니다. 두 번의 지각이 기록됐습니다. 비슷한 아침 외출 때 기존 방식과 열쇠함을 쓸 때의 찾는 시간을 비교합니다. 시간이 줄면 개선 신호로 보고, 출입에 방해되면 중단합니다. 장보기 메모도 목록에 남깁니다. 비슷한 장보기에서 목록을 빠뜨리는 일이 줄어드는지 확인하고, 매장에서 메모를 열 수 없으면 보류합니다. 모두 제안이며 시험 결과는 아직 없습니다.
+
 ## Before sharing notes · 입력 전 확인
 
 Use a made-up example first. Replace names with roles, exact dates with relative periods, and customer details with counts. Do this **before** sending anything to the assistant. These instructions cannot remove material already sent to a provider. If a copy asks for your password, payment or a complete chat export, stop.
@@ -44,7 +52,7 @@ Possible first idea: add a test-account readiness check before review handoff. T
 
 | Request | What you get |
 | --- | --- |
-| /ei | All supported ideas, then all difficulties and their sources |
+| /ei | Every supported idea with a check, unresolved difficulties and a reasoned first priority |
 | /EI summary | Observations and gaps, without ranking |
 | /EI field-check | A hidden assumption and a test that could disprove it |
 | Every Idea kit 1 | A measurement card for problem 1, plus a trial if you supply a change |
@@ -79,7 +87,7 @@ Start at **[shinchuljin77/every-idea-retrospectives](https://github.com/shinchul
 
 **공식 주소를 먼저 확인하세요.** 주소창에서 소유자와 저장소 이름을 대조하세요. 무료판은 이 설명서를 포함한 문서 5개로 구성됩니다. 별도 설치 프로그램, 결제, 비밀번호나 API 키를 요구하지 않습니다. 출처 문구를 복사한 사본이 공식판임을 보장하지 않습니다. 허용된 포크와 독자 개발은 존중합니다.
 
-[Fixed source for the four files below · 아래 네 파일의 기준본](https://github.com/shinchuljin77/every-idea-retrospectives/tree/4ab4dccba0cf3ea9abcfd41335540faa3d7b3363) · [Report suspected impersonation · 사칭 의심 제보](https://github.com/shinchuljin77/every-idea-retrospectives/issues)
+[Fixed source for the four files below · 아래 네 파일의 기준본](https://github.com/shinchuljin77/every-idea-retrospectives/tree/7cbeeb3ea8054c17142c25de0f6e72ec823d7d63) · [Report suspected impersonation · 사칭 의심 제보](https://github.com/shinchuljin77/every-idea-retrospectives/issues)
 
 Compare the extracted files from GitHub's **Download ZIP** before editing. In PowerShell, run the following from the extracted folder. Compare against the official repository, not a checksum supplied by a third party. A match confirms file content only. These files have no separate creator signature.
 
@@ -93,5 +101,5 @@ Get-FileHash -Algorithm SHA256 -LiteralPath .\EXAMPLES.md, .\ei\LICENSE.md, .\ei
 |---|---|
 | EXAMPLES.md | ef5376d90b71163b2b098b09a9e575bfabea814a284b5ca2663dc4e8a175949b |
 | ei/LICENSE.md | e7f06e6fd04bb3bd88d1a5f51127c57bcf4194d871105a824ddc7f58b1c31352 |
-| ei/NOTICE.md | 38b0e0e363c677d266d31003681d6e5b5c183c6ca23eaed407a5430c0e7629a4 |
-| ei/SKILL.md | dbb90b16fc04246a5a9e364d2adcc900a43d034f1a8d2750b0412c4dcc1ce21b |
+| ei/NOTICE.md | 90061ca9599d29e0801385f88af09e3076d023c71cc52a409d028ea5562b9bca |
+| ei/SKILL.md | 7e5da6115d92b16112b9e2e3b30d8fdd1fb846e91b69510aa6e9c5b2a2ea6f18 |
