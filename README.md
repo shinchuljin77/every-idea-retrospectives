@@ -1,8 +1,8 @@
-# Every Idea · Retrospectives
+# Every Idea · 기록에서 아이디어 찾기
 
-**EI Free 2.4** reviews the last 7 calendar days, including today. Add a local event date (YYYY-MM-DD) or days ago to each anonymous note. Get a prioritized problem list, one tentative internal improvement idea when supported, and a baseline card. Choose a change yourself before asking for a trial.
+**EI Free 2.5** · Type `/ei` with dated, anonymous notes from the last seven days, including today. When the evidence supports a change, the first result is one practical improvement idea with its source. Otherwise EI explains what is missing.
 
-**최근 7일 무료판** · 오늘과 그 전 6일에 발생한 일만 다룹니다. 날짜나 ‘며칠 전’을 표시한 익명 기록을 직접 주세요. 반복 문제와 우선순위를 정리하고 근거가 있으면 업무 개선 아이디어 한 가지를 제안합니다. 개선안을 선택하면 시험 방법도 정리합니다.
+**무료판에서 아이디어 찾기** · `/ei`와 함께 오늘까지 7일 동안 있었던 일을 날짜와 함께 익명으로 적어 주세요. 불편하다고 쓰지 않아도 두 번 하는 일이나 이미 쓰는 요령에서 개선 아이디어 한 가지를 찾아 먼저 보여 줍니다. 근거가 부족하면 무엇을 더 알아야 하는지 알려 줍니다.
 
 **Chat handoff** · Copy the short recap after a full review or experiment plan to resume later. No automatic file saving.
 
@@ -40,10 +40,11 @@ In an assistant that supports skills, load the [ei directory](ei/) and type **/E
 > B. Yesterday, QA waited three hours for a test account.  
 > Today, a different team cut deployment time with a build cache.
 
-Expected reasoning: two incidents suggest an access bottleneck. The build cache result is unrelated. Keep adoption on hold. Measure how long access takes. If your team proposes requesting accounts at planning time, provide that change explicitly. Then compare similar tasks and check whether QA spends more time on setup.
+Possible first idea: add a test-account readiness check before review handoff. This is a proposal only. Two incidents suggest an access bottleneck. The build cache result is unrelated. Keep adoption on hold. Measure how long access takes. If your team proposes requesting accounts at planning time, provide that change explicitly. Then compare similar tasks and check whether QA spends more time on setup.
 
 | Request | What you get |
 | --- | --- |
+| /ei | One grounded idea first, then evidence and priorities |
 | /EI summary | Observations and gaps, without ranking |
 | /EI field-check | A hidden assumption and a test that could disprove it |
 | Every Idea kit 1 | A measurement card for problem 1, plus a trial if you supply a change |
@@ -70,7 +71,7 @@ No scripts, dependencies or accounts beyond your chosen assistant are required. 
 
 **EI 무료판**은 무료로 사용하고 자신이 쓸 사본을 수정할 수 있습니다. 유료판 EI Pro는 별도로 출시할 계획이며 자동 전환이나 자동 청구는 없습니다. 기존 사본에는 당시의 조건이 유지됩니다. [무료판 사용 조건](ei/LICENSE.md)을 확인하세요.
 
-This is the maintainer's public retrospective edition of Every Idea 2.4. It uses supplied notes only. It omits private history connectors, scoring automation and prototype execution. It does not claim validated business outcomes. Free to use and modify locally under the [custom terms](ei/LICENSE.md). Separate redistribution or sale requires permission. [Origin and changes](ei/NOTICE.md).
+This is the maintainer's public retrospective edition of Every Idea 2.5. It uses supplied notes only. It omits private history connectors, scoring automation and prototype execution. It does not claim validated business outcomes. Free to use and modify locally under the [custom terms](ei/LICENSE.md). Separate redistribution or sale requires permission. [Origin and changes](ei/NOTICE.md).
 
 ## Verify EI Free · 공식 배포본 확인
 
@@ -78,7 +79,7 @@ Start at **[shinchuljin77/every-idea-retrospectives](https://github.com/shinchul
 
 **공식 주소를 먼저 확인하세요.** 주소창에서 소유자와 저장소 이름을 대조하세요. 무료판은 이 설명서를 포함한 문서 5개로 구성됩니다. 별도 설치 프로그램, 결제, 비밀번호나 API 키를 요구하지 않습니다. 출처 문구를 복사한 사본이 공식판임을 보장하지 않습니다. 허용된 포크와 독자 개발은 존중합니다.
 
-[Fixed source for the four files below · 아래 네 파일의 기준본](https://github.com/shinchuljin77/every-idea-retrospectives/tree/89e6740284d19b908228eee1688964974480c7e4) · [Report suspected impersonation · 사칭 의심 제보](https://github.com/shinchuljin77/every-idea-retrospectives/issues)
+[Fixed source for the four files below · 아래 네 파일의 기준본](https://github.com/shinchuljin77/every-idea-retrospectives/tree/2d15ed7a8452e07ce185e418f0d26134a9589b95) · [Report suspected impersonation · 사칭 의심 제보](https://github.com/shinchuljin77/every-idea-retrospectives/issues)
 
 Compare the extracted files from GitHub's **Download ZIP** before editing. In PowerShell, run the following from the extracted folder. Compare against the official repository, not a checksum supplied by a third party. A match confirms file content only. These files have no separate creator signature.
 
@@ -92,5 +93,5 @@ Get-FileHash -Algorithm SHA256 -LiteralPath .\EXAMPLES.md, .\ei\LICENSE.md, .\ei
 |---|---|
 | EXAMPLES.md | bffd3ac837e515e0d066db0d23127f4ab7bd42887b0bcbecdd897f45f6d32732 |
 | ei/LICENSE.md | e7f06e6fd04bb3bd88d1a5f51127c57bcf4194d871105a824ddc7f58b1c31352 |
-| ei/NOTICE.md | c5a2514da9aebab14e7545cbc96c10826b5cfa51680d9cb5a89fd56a88a24615 |
-| ei/SKILL.md | e97b4f0ef3364f18af2b6c4860f24af160da6663014bfb15da466be33bccf705 |
+| ei/NOTICE.md | 79ce41bc9ecec27a8e107f15bda644c0f39bc4edef60aeee2ec629471666ea9d |
+| ei/SKILL.md | b0b5acdcbd3812f45112ca67129ea818c4ae7e456a090360d821690d1cf2d32c |
