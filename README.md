@@ -1,10 +1,10 @@
-# Every Idea · 일상의 불편에서 시험할 아이디어 찾기
+# Every Idea · 대화 속에서 놓친 아이디어 찾기
 
-**EI Free 2.6** · Type `/ei` with dated, anonymous notes from the last seven days, including today. Turn everyday frustrations into testable ideas. See every distinct idea and its check, then review what happened and which idea to try first. A star highlights a promising difference within your notes only. Ask for details by ID.
+**EI Free 2.7** · Type `/ei` with dated, anonymous notes from the last seven days, including today. Recover passing thoughts and connect ideas across conversations, even when nothing went wrong. See every distinct idea and its check, then review what happened and which idea to try first. A star highlights a promising difference within your notes only. Ask for details by ID.
 
-**일상에서 아이디어를 찾고 무엇부터 시험할지 정합니다.** · `/ei`와 함께 오늘까지 7일 동안 있었던 일을 날짜와 함께 익명으로 적어 주세요. 각 아이디어에 비교 조건, 확인할 변화, 성공과 중단 기준을 붙입니다. 회고에서 반복 횟수와 실제 영향을 살펴 먼저 시험할 후보와 이유를 알려 줍니다.
+**무심코 한 말에서 아이디어를 다시 찾습니다.** · `/ei`와 함께 오늘까지 7일 동안 있었던 일을 날짜와 함께 익명으로 적어 주세요. 각 아이디어에 비교 조건, 확인할 변화, 성공과 중단 기준을 붙입니다. 회고에서 반복 횟수와 실제 영향을 살펴 먼저 시험할 후보와 이유를 알려 줍니다.
 
-내가 떠올린 아이디어와 AI가 제안한 개선안을 구분해 모두 보여 준 뒤, 아직 해결하지 못한 불편까지 정리합니다. 같은 제안은 근거를 모아 한 번만 보여 주고, 같은 불편의 다른 해결책은 각각 남깁니다. ★는 내 기록에서 기존 방식과 다른 점이 뚜렷한 후보입니다. 시장 독창성은 확인하지 않습니다. 긴 목록은 ‘이어하기’, 자세한 설명은 ‘I2 자세히’처럼 요청하세요.
+불편한 일이 없어도 됩니다. 스쳐 간 제안이나 보류했던 생각을 다시 찾고, 서로 다른 대화에서 연결할 만한 단서가 있으면 새로운 활용법을 제안합니다. 내 생각과 AI의 가설은 출처를 붙여 구분합니다. 같은 제안은 근거를 모아 한 번만 보여 주고, 같은 불편의 다른 해결책은 각각 남깁니다. ★는 내 기록에서 기존 방식과 다른 점이 뚜렷한 후보입니다. 시장 독창성은 확인하지 않습니다. 긴 목록은 ‘이어하기’, 자세한 설명은 ‘I2 자세히’처럼 요청하세요.
 
 **Chat handoff** · Copy the short recap after a full review or experiment plan to resume later. No automatic file saving.
 
@@ -27,6 +27,14 @@ While taking part in South Korea’s **모두의 창업** entrepreneurship progr
 **날짜 입력 예시** · 같은 날 발생한 일은 “아래 두 건은 모두 어제 발생했습니다”라고 한 번만 적어도 됩니다. 대화를 저장한 날짜는 사건 날짜가 아닙니다. 최근 기록이 한 건이면 그 한 건만 정리합니다. 기간 안에 해당하는 기록이 없으면 기간과 제외 건수만 표시합니다. 원본을 삭제하지 않습니다.
 
 ### 직접 해 보기
+
+> /ei 사흘 전 식물 사진으로 성장 영상을 만들면 재미있겠다고 했어. 어제 음악 시간에는 장면마다 리듬을 다르게 붙였어.
+
+**내가 꺼낸 생각** · 식물 사진을 시간순으로 엮어 성장 영상을 만든다.
+
+**AI가 연결한 아이디어** · 잎이 펴지는 장면에 맞춰 리듬을 바꿔 본다. 영상과 음악 수업에서 각각 가져온 단서다. 같은 영상에 일정한 리듬과 변화하는 리듬을 붙여 어느 쪽에서 성장 시점이 더 잘 보이는지 비교한다. 리듬 때문에 변화가 오히려 덜 보인다면 보류한다.
+
+### 불편을 발견한 경우
 
 > /ei 어제 집에서 열쇠를 찾느라 10분 늦었고 오늘도 8분 늦었어. 현관에 열쇠함을 두면 어떨까? 오늘은 장보기 목록도 집에 두고 왔어. 휴대폰 메모를 써 볼까?
 
@@ -52,10 +60,10 @@ Possible first idea: add a test-account readiness check before review handoff. T
 
 | Request | What you get |
 | --- | --- |
-| /ei | Every supported idea with a check, unresolved difficulties and a reasoned first priority |
+| /ei | Recovered ideas, new connections, checks and what to try first |
 | /EI summary | Observations and gaps, without ranking |
 | /EI field-check | A hidden assumption and a test that could disprove it |
-| Every Idea kit 1 | A measurement card for problem 1, plus a trial if you supply a change |
+| Every Idea kit 1 | A measurement card for the selected idea or problem 1, plus a trial if you supply a change |
 | Every Idea revive | The old blocker and evidence needed to reconsider |
 | /EI help | Commands and an example |
 
@@ -79,7 +87,7 @@ No scripts, dependencies or accounts beyond your chosen assistant are required. 
 
 **EI 무료판**은 무료로 사용하고 자신이 쓸 사본을 수정할 수 있습니다. 유료판 EI Pro는 별도로 출시할 계획이며 자동 전환이나 자동 청구는 없습니다. 기존 사본에는 당시의 조건이 유지됩니다. [무료판 사용 조건](ei/LICENSE.md)을 확인하세요.
 
-This is the maintainer's public retrospective edition of Every Idea 2.6. It uses supplied notes only. It omits private history connectors, scoring automation and prototype execution. It does not claim validated business outcomes. Free to use and modify locally under the [custom terms](ei/LICENSE.md). Separate redistribution or sale requires permission. [Origin and changes](ei/NOTICE.md).
+This is the maintainer's public retrospective edition of Every Idea 2.7. It uses supplied notes only. It omits private history connectors, scoring automation and prototype execution. It does not claim validated business outcomes. Free to use and modify locally under the [custom terms](ei/LICENSE.md). Separate redistribution or sale requires permission. [Origin and changes](ei/NOTICE.md).
 
 ## Verify EI Free · 공식 배포본 확인
 
@@ -87,7 +95,7 @@ Start at **[shinchuljin77/every-idea-retrospectives](https://github.com/shinchul
 
 **공식 주소를 먼저 확인하세요.** 주소창에서 소유자와 저장소 이름을 대조하세요. 무료판은 이 설명서를 포함한 문서 5개로 구성됩니다. 별도 설치 프로그램, 결제, 비밀번호나 API 키를 요구하지 않습니다. 출처 문구를 복사한 사본이 공식판임을 보장하지 않습니다. 허용된 포크와 독자 개발은 존중합니다.
 
-[Fixed source for the four files below · 아래 네 파일의 기준본](https://github.com/shinchuljin77/every-idea-retrospectives/tree/04b7526c53ece6888380b98716d02872a00c994d) · [Report suspected impersonation · 사칭 의심 제보](https://github.com/shinchuljin77/every-idea-retrospectives/issues)
+[Fixed source for the four files below · 아래 네 파일의 기준본](https://github.com/shinchuljin77/every-idea-retrospectives/tree/ca437aff8ac254e38b8153214ea880eb1f54e820) · [Report suspected impersonation · 사칭 의심 제보](https://github.com/shinchuljin77/every-idea-retrospectives/issues)
 
 Compare the extracted files from GitHub's **Download ZIP** before editing. In PowerShell, run the following from the extracted folder. Compare against the official repository, not a checksum supplied by a third party. A match confirms file content only. These files have no separate creator signature.
 
@@ -101,5 +109,5 @@ Get-FileHash -Algorithm SHA256 -LiteralPath .\EXAMPLES.md, .\ei\LICENSE.md, .\ei
 |---|---|
 | EXAMPLES.md | ef5376d90b71163b2b098b09a9e575bfabea814a284b5ca2663dc4e8a175949b |
 | ei/LICENSE.md | e7f06e6fd04bb3bd88d1a5f51127c57bcf4194d871105a824ddc7f58b1c31352 |
-| ei/NOTICE.md | 90061ca9599d29e0801385f88af09e3076d023c71cc52a409d028ea5562b9bca |
-| ei/SKILL.md | 7c4379ad1210a44a43fc6f1dec7fa2927ff217e6c56c844be3d432e145bd9d7b |
+| ei/NOTICE.md | c378ff093e24d30db82ba8a65997579d1973c2c7b938d614a01d78872b8a45b1 |
+| ei/SKILL.md | 7134399b8f292759dde83143d15aa544f9c1a076131d3357059e29c6a3474fd1 |
