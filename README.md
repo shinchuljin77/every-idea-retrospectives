@@ -2,6 +2,14 @@
 
 Turn two redacted sprint notes into one small experiment. Every Idea (EI) helps a project lead distinguish recurring blockers from duplicate reports, decide what to test first and identify when a shelved idea deserves another look.
 
+**Why I built Every Idea**
+
+While taking part in South Korea’s **모두의 창업** entrepreneurship program, I reread my AI conversations and noticed how often I’d mentioned the same frustrations without acting on them. I started this independent project to revisit those problems and test ideas one at a time. The program’s name inspired **모두의 아이디어**, the Korean name for **Every Idea**.
+
+**만든 계기**
+
+‘모두의 창업’에 참여하면서 AI와 나눈 대화를 다시 읽다가, 같은 불편을 여러 번 이야기하고도 그냥 지나쳤다는 걸 발견했습니다. 그 문제들을 다시 찾아 하나씩 시험해 보려고 이 개인 프로젝트를 시작했고, ‘모두의 창업’에서 이름을 따 **‘모두의 아이디어’(Every Idea)**라고 지었습니다.
+
 [Read the skill](ei/SKILL.md) · [Review cases](EXAMPLES.md) · [한국어](#한국어) · [Terms](ei/LICENSE.md)
 
 ## Try it
