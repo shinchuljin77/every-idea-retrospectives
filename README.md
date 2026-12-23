@@ -87,7 +87,7 @@ Start at **[shinchuljin77/every-idea-retrospectives](https://github.com/shinchul
 
 **공식 주소를 먼저 확인하세요.** 주소창에서 소유자와 저장소 이름을 대조하세요. 무료판은 이 설명서를 포함한 문서 5개로 구성됩니다. 별도 설치 프로그램, 결제, 비밀번호나 API 키를 요구하지 않습니다. 출처 문구를 복사한 사본이 공식판임을 보장하지 않습니다. 허용된 포크와 독자 개발은 존중합니다.
 
-[Fixed source for the four files below · 아래 네 파일의 기준본](https://github.com/shinchuljin77/every-idea-retrospectives/tree/7cbeeb3ea8054c17142c25de0f6e72ec823d7d63) · [Report suspected impersonation · 사칭 의심 제보](https://github.com/shinchuljin77/every-idea-retrospectives/issues)
+[Fixed source for the four files below · 아래 네 파일의 기준본](https://github.com/shinchuljin77/every-idea-retrospectives/tree/b13df3a72f25214c8f2b6a321945615cbfaa0281) · [Report suspected impersonation · 사칭 의심 제보](https://github.com/shinchuljin77/every-idea-retrospectives/issues)
 
 Compare the extracted files from GitHub's **Download ZIP** before editing. In PowerShell, run the following from the extracted folder. Compare against the official repository, not a checksum supplied by a third party. A match confirms file content only. These files have no separate creator signature.
 
@@ -102,4 +102,4 @@ Get-FileHash -Algorithm SHA256 -LiteralPath .\EXAMPLES.md, .\ei\LICENSE.md, .\ei
 | EXAMPLES.md | ef5376d90b71163b2b098b09a9e575bfabea814a284b5ca2663dc4e8a175949b |
 | ei/LICENSE.md | e7f06e6fd04bb3bd88d1a5f51127c57bcf4194d871105a824ddc7f58b1c31352 |
 | ei/NOTICE.md | 90061ca9599d29e0801385f88af09e3076d023c71cc52a409d028ea5562b9bca |
-| ei/SKILL.md | 7e5da6115d92b16112b9e2e3b30d8fdd1fb846e91b69510aa6e9c5b2a2ea6f18 |
+| ei/SKILL.md | ab8558278ea59555f82330a0716718e84353920f2114f53d3fe7310be154c010 |
