@@ -1,0 +1,28 @@
+# Every Idea 1.1 · Terms of use / 사용 조건
+
+Copyright © 2026 shinchuljin77 · [Official source / 공식 저장소](https://github.com/shinchuljin77/every-idea-retrospectives)
+
+## English
+
+These terms cover the Every Idea (EI) files supplied with version 1.1 and later releases that include these terms. Earlier releases, including 0.6 and 1.0, retain their original terms.
+
+- **Free use.** Anyone may download, install and use EI free of charge and modify a local copy for their own use.
+- **Sharing.** Share the official link above. You need the author's permission to redistribute or sell original or modified EI files separately, including a single file or a complete package. This applies to free public uploads too. These terms grant no right to relicense EI.
+- **Attribution.** Keep the copyright and source notices. When presenting a modified copy to others, identify your changes. Do not claim authorship of the original, impersonate its author or falsely describe a copy as official or endorsed.
+
+Rights under applicable law and the [GitHub Terms of Service](https://docs.github.com/en/site-policy/github-terms/github-terms-of-service#5-license-grant-to-other-users), including viewing and forking public repositories on GitHub, remain unaffected.
+
+These terms grant no rights to anyone else's notes or data. The author makes no claim under these terms to ownership of ideas or AI outputs. You may independently develop tools based on similar ideas without copying EI files. Third-party AI services have their own fees and limits. Check suggestions before acting on them.
+
+## 한국어
+
+이 조건은 Every Idea(EI) 1.1과 이 조건을 포함한 이후 버전의 EI 파일에 적용됩니다. 0.6과 1.0 등 이전 버전에는 당시의 사용 조건이 그대로 적용됩니다.
+
+- **무료 사용** · 누구나 EI를 무료로 내려받아 설치하고 사용할 수 있습니다. 자신이 쓸 사본은 직접 수정할 수 있습니다.
+- **공유** · EI를 소개할 때는 위 공식 저장소 링크를 공유해 주세요. 원본이나 수정본을 따로 재배포하거나 판매하려면 제작자의 허락이 필요합니다. 개별 파일이나 전체 묶음을 무료로 공개하는 경우도 마찬가지입니다. 이 조건은 EI에 다른 라이선스를 적용할 권한을 부여하지 않습니다.
+- **출처 표시** · 저작권과 출처 표기를 유지하세요. 수정본을 다른 사람에게 보여 줄 때는 바꾼 부분을 밝혀 주세요. 원작을 자신이 만들었다고 주장하거나 제작자를 사칭해서는 안 됩니다. 공식 배포본이나 제작자가 승인한 사본이라고 허위로 표시해서도 안 됩니다.
+
+관련 법과 [GitHub 이용약관](https://docs.github.com/en/site-policy/github-terms/github-terms-of-service#5-license-grant-to-other-users)이 보장하는 권리는 그대로 유지됩니다. 여기에는 GitHub에서 공개 저장소를 열람하고 포크하는 권리도 포함됩니다.
+
+이 조건은 다른 사람의 메모나 데이터에 대한 권리를 부여하지 않습니다. EI 제작자는 이 조건을 근거로 아이디어나 AI 결과물에 대한 소유권을 주장하지 않습니다. EI 파일을 복사하지 않고 비슷한 아이디어로 도구를 독자적으로 개발할 수 있습니다. 각 AI 서비스의 요금과 한도는 별도입니다. 제안을 실행하기 전에 직접 확인하세요.
+
