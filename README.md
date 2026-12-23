@@ -53,3 +53,26 @@ No scripts, dependencies or accounts beyond your chosen assistant are required. 
 **EI 무료판**은 무료로 사용하고 자신이 쓸 사본을 수정할 수 있습니다. 유료판 EI Pro는 별도로 출시할 계획이며 자동 전환이나 자동 청구는 없습니다. 기존 사본에는 당시의 조건이 유지됩니다. [무료판 사용 조건](ei/LICENSE.md)을 확인하세요.
 
 This is the maintainer's public retrospective edition of Every Idea 2.0. It uses supplied notes only. It omits private history connectors, scoring automation and prototype execution. It does not claim validated business outcomes. Free to use and modify locally under the [custom terms](ei/LICENSE.md). Separate redistribution or sale requires permission. [Origin and changes](ei/NOTICE.md).
+
+## Verify EI Free · 공식 배포본 확인
+
+Start at **[shinchuljin77/every-idea-retrospectives](https://github.com/shinchuljin77/every-idea-retrospectives)**. Check the owner and repository name in the address bar. This edition contains five Markdown files, including this README. It requires no installer, payment, password or API key. A fork or modified copy is not an official release merely because it carries these notices. Independent implementations and permitted forks remain welcome.
+
+**공식 주소를 먼저 확인하세요.** 주소창에서 소유자와 저장소 이름을 대조하세요. 무료판은 이 설명서를 포함한 문서 5개로 구성됩니다. 별도 설치 프로그램, 결제, 비밀번호나 API 키를 요구하지 않습니다. 출처 문구를 복사한 사본이 공식판임을 보장하지 않습니다. 허용된 포크와 독자 개발은 존중합니다.
+
+[Fixed source for the four files below · 아래 네 파일의 기준본](https://github.com/shinchuljin77/every-idea-retrospectives/tree/e6b24aff0aca2216cb5ffd303d783e3d7b89634a) · [Report suspected impersonation · 사칭 의심 제보](https://github.com/shinchuljin77/every-idea-retrospectives/issues)
+
+Compare the extracted files from GitHub's **Download ZIP** before editing. In PowerShell, run the following from the extracted folder. Compare against the official repository, not a checksum supplied by a third party. A match confirms file content only. These files have no separate creator signature.
+
+GitHub에서 받은 ZIP을 풀고 수정하기 전에 해당 폴더의 PowerShell에서 아래 명령을 실행하세요. 공식 저장소의 값과 다르면 사용을 멈추고 원본을 다시 확인하세요. 줄바꿈 변환으로도 값이 달라집니다. 검증값은 파일 일치 여부만 보여 줍니다. 제작자의 별도 전자서명은 없습니다. 공개 제보에는 공개 주소만 적고 개인 기록이나 유료 파일은 올리지 마세요.
+
+~~~powershell
+Get-FileHash -Algorithm SHA256 -LiteralPath .\EXAMPLES.md, .\ei\LICENSE.md, .\ei\NOTICE.md, .\ei\SKILL.md | Format-List Path,Hash
+~~~
+
+| File | SHA-256 |
+|---|---|
+| EXAMPLES.md | e60a67f3635925e1f8134b6ee75170e0cca2abd30f44eaadefd3182459af217a |
+| ei/LICENSE.md | e7f06e6fd04bb3bd88d1a5f51127c57bcf4194d871105a824ddc7f58b1c31352 |
+| ei/NOTICE.md | de5a112995f8318209d6630eb0ab616116ff499cf2733847486b2a263ac97fd7 |
+| ei/SKILL.md | 33a6a7d561379026d2e7fb3686820cf87e2e2d54744c74e7d3c39278fbc070b7 |
