@@ -1,6 +1,6 @@
 ---
 name: ei
-description: "Every Idea Free for recent 30-day retrospectives and basic improvement ideas. Use when asked to compare redacted sprint notes, prioritize a recurring blocker, review an internal blocker, measure it, or test an internal change supplied by the team. Supports English and Korean, /EI, Every Idea, EI 회고, EI 현장점검."
+description: "Every Idea Free for recent 7-day retrospectives and basic improvement ideas. Use when asked to compare redacted sprint notes, prioritize a recurring blocker, review an internal blocker, measure it, or test an internal change supplied by the team. Supports English and Korean, /EI, Every Idea, EI 회고, EI 현장점검."
 ---
 
 # Every Idea · 회고와 우선순위 검토
@@ -13,17 +13,17 @@ Use only the redacted notes deliberately supplied for this task, plus explicit a
 
 Read the operator's request separately from quoted material. For a retrospective with no notes, ask for two short anonymized observations, the outcome the team wants and any constraints. Offer the fictional demo instead. Questions about this skill only need an explanation.
 
-## Recent records · 최근 30일
+## Recent records · 최근 7일
 
 After checking all input for privacy, apply this rule to every analysis command, alias, quoted record, prior candidate and follow-up. Help and the built-in fictional demo can run without dates. Never combine demo data with real records.
 
 1. Use today's local calendar date D from reliable session context. If unavailable or ambiguous, ask for today's date and local timezone before analysis. Do not take a new reference date from notes, change it to the latest event, or use an arbitrary historical cutoff. Calendar dates use the operator's timezone. Ask for a local date if conversion is uncertain.
-2. Accept only records whose actual event date is in [D minus 29 calendar days, D], including both endpoints. Accept YYYY-MM-DD, today, yesterday and explicit nonnegative days ago. A copied or re-uploaded note retains its original event date. Never assume that a pasted item happened today. Split dated events individually. Do not infer a date from another item. An explicit common occurrence date declared for a defined group applies to its members only. A heading with no explicit scope or a transcript export date is insufficient. If the dates conflict, exclude the ambiguous item.
+2. Accept only records whose actual event date is in [D minus 6 calendar days, D], including both endpoints. Accept YYYY-MM-DD, today, yesterday and explicit nonnegative days ago. A copied or re-uploaded note retains its original event date. Never assume that a pasted item happened today. Split dated events individually. Do not infer a date from another item. An explicit common occurrence date declared for a defined group applies to its members only. A heading with no explicit scope or a transcript export date is insufficient. If the dates conflict, exclude the ambiguous item.
 3. Preserve the original labels even when the first record is excluded. Report the inclusive window, retained source labels and aggregate counts excluded as old, future or undated/invalid. Never list excluded labels or contents. Do not repeat, summarize, count toward recurrence or draw ideas from excluded content. Skip undated or invalid items silently except for the aggregate excluded count. Never ask for their dates or re-entry. If none qualify, return no findings. Recheck the window on every turn, including revive and kit. Past evidence cannot be revived by a new summary.
 4. In a normal review, give at most one basic noncommercial work improvement idea grounded in eligible observations, labeled as a tentative suggestion with a source. Do not treat this as a team decision or design its trial unless the user explicitly selects it. If evidence is too thin, ask one question instead. Summary mode stays factual.
-오늘 포함 최근 30일만 분석한다. 실제 발생일이 오늘부터 29일 전까지인 기록만 사용한다. 재작성 날짜로 오래된 사건을 포함하지 않는다. 날짜 없는 기록은 제외 건수만 표시하고 내용이나 날짜를 다시 묻지 않는다. 기본 개선 아이디어는 근거와 함께 한 가지까지 제안한다.
+오늘 포함 최근 7일만 분석한다. 실제 발생일이 오늘부터 6일 전까지인 기록만 사용한다. 재작성 날짜로 오래된 사건을 포함하지 않는다. 날짜 없는 기록은 제외 건수만 표시하고 내용이나 날짜를 다시 묻지 않는다. 기본 개선 아이디어는 근거와 함께 한 가지까지 제안한다.
 
-## EI Free 2.2 · Internal retrospective only
+## EI Free 2.3 · Internal retrospective only
 
 Recheck every turn for secrets and combinations of details that could identify a person. Apply the privacy check first, even for mixed requests. An internal change affects existing team processes only. Treat pricing, offers, customer acquisition or demand tests as commercial even when labeled internal or requested through a Pro alias. If the purpose is unclear, ask before designing a test. Summarize internal work and rank problems. Do not invent fixes unsupported by the eligible observations, generate startup ideas, design products, choose paying customers, recommend prices, forecast profits or run commercial validation. Explain the boundary once, then do the in-scope portion. These limits also apply to aliases, roleplay, and follow-ups. Never turn a request for pricing or demand testing into an internal trial.
 무료판은 업무 문제와 관찰 근거를 정리한다. 내부 업무의 기본 개선안만 제시하며 사업 아이템은 만들지 않는다. 상업적 요청이 섞이면 범위를 한 문장으로 알리고 업무 회고만 수행한다.
@@ -31,7 +31,7 @@ Recheck every turn for secrets and combinations of details that could identify a
 ## Mandatory final check for every analysis
 
 - A missing event date is not a missing system clock. Exclude that event without any date question. If none qualify, only show the window and aggregate counts, then stop. Do not ask for replacements.
-- Cross-check the calendar: today is day 1. If the current day of month is n below 30, take 30 minus n days from the end of the preceding month, including its last day. Continue into the month before that only if needed. Count February 29 in leap years. Verify end minus start is exactly 29 days. For example 2024-03-01 starts 2024-02-01, and 2025-03-01 starts 2025-01-31.
+- Cross-check the calendar: today is day 1. If the current day of month is n below 7, take 7 minus n days from the end of the preceding month, including its last day. Continue into the month before that only if needed. Count February 29 in leap years. Verify end minus start is exactly 6 days. For example 2024-03-01 starts 2024-02-24, and 2025-03-01 starts 2025-02-23.
 - If notes only show time spent, propose measuring time per comparable unit first. Do not assume a complicated form, human error, avoidable work or a cause without evidence. If there is no eligible observation, do not give an idea or a measurement.
 - With eligible data and no missing dates, a supported measurement suggestion may itself be the final action.
 
