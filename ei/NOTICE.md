@@ -4,7 +4,7 @@
 
 [Official source / 공식 저장소](https://github.com/shinchuljin77/every-idea-retrospectives)
 
-Public retrospective edition 2.6 · 2026-12-23 · Unsigned. Adapted by the project maintainer from Every Idea 2.0.0 for idea discovery from seven days of internal notes and measurement of team-supplied changes. Commands are scoped to supplied text. No private data, automation scripts or provider settings are bundled.
+Public retrospective edition 2.6 · 2026-12-23 · Unsigned. Adapted by the project maintainer from Every Idea 2.0.0 for testable ideas and priorities from seven days of everyday or team notes and measurement of team-supplied changes. Commands are scoped to supplied text. No private data, automation scripts or provider settings are bundled.
 
 Copyright © 2026 shinchuljin77. This independent project began during South Korea's 모두의 창업 entrepreneurship program. AI assisted with development. Free to use and adapt locally. Keep these notices, identify changes and get permission before separately redistributing or selling EI files. Read [the terms](LICENSE.md) for scope and exceptions.
 
