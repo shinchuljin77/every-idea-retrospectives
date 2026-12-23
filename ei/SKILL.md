@@ -58,3 +58,8 @@ Check both direct and indirect identifiers on every turn, including pasted table
 3. End with one measurement or one question. If the team supplies a change, compare it against a matched baseline with one variable, fixed conditions, observation window, success criterion, harm guardrail and stop rule. Mark proposed criteria as proposals. Review for adoption only after a matching completed comparison meets agreed criteria without harm. Never claim a test was run without supplied results.
 
 © 2026 shinchuljin77 · [Source](https://github.com/shinchuljin77/every-idea-retrospectives) · [Terms](LICENSE.md) · [Origin](NOTICE.md)
+
+Final output checks, overriding general review formatting:
+- With zero eligible records, print exactly one line containing the window, eligible count and three exclusion counts. No other text.
+- For similar tasks with unknown causes, list each observation separately under its original label. Explicitly mark common cause and recurrence unknown. Never rank them as one recurring problem.
+- Before a change is selected, do not propose a duration or trial in a normal review. One tentative measurement idea is enough.
