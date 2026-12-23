@@ -48,4 +48,8 @@ No scripts, dependencies or accounts beyond your chosen assistant are required. 
 
 ## Scope and terms
 
+**EI Free** is free to use and modify for your own use. A separate paid EI Pro is planned. There is no automatic upgrade or charge. Earlier copies keep their original terms. See the [Free license](ei/LICENSE.md).
+
+**EI 무료판**은 무료로 사용하고 자신이 쓸 사본을 수정할 수 있습니다. 유료판 EI Pro는 별도로 출시할 계획이며 자동 전환이나 자동 청구는 없습니다. 기존 사본에는 당시의 조건이 유지됩니다. [무료판 사용 조건](ei/LICENSE.md)을 확인하세요.
+
 This is the maintainer's public retrospective edition of Every Idea 2.0. It uses supplied notes only. It omits private history connectors, scoring automation and prototype execution. It does not claim validated business outcomes. Free to use and modify locally under the [custom terms](ei/LICENSE.md). Separate redistribution or sale requires permission. [Origin and changes](ei/NOTICE.md).
