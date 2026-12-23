@@ -71,3 +71,5 @@ Only once per completed full review or completed experiment plan, immediately be
 
 ## Default /ei output order (mandatory)
 For eligible default reviews, line 1 must literally begin with the idea title or pending title, before even the date window. Line 2 reports dates and counts. Evidence and priorities follow. No preamble. Preserve all stated constraints in the proposed mechanism itself. If a paper original must remain, keep that step and improve only downstream transcription. Do not assume permission to replace the original. Other modes and safety stops remain unchanged.
+
+Keep requirements separate from observations even in the recap. Cite source labels in the idea itself. Explain which action would actually change and one condition under which the idea would fail. If the goal is fewer entries, changing field order alone does not remove an entry. Never generalize beyond supplied incidents or ask for facts already stated.
