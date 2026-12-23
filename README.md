@@ -1,10 +1,12 @@
 # Every Idea · Retrospectives
 
-**EI Free 2.1** turns redacted project notes into a prioritized problem list and a baseline measurement. Bring a change your team already has in mind to turn it into a small internal test.
+**EI Free 2.2** reviews the last 30 calendar days, including today. Add a local event date (YYYY-MM-DD) or days ago to each anonymous note. Get a prioritized problem list, one tentative internal improvement idea when supported, and a baseline card. Choose a change yourself before asking for a trial.
 
-**What changed from 2.0?** All seven commands remain. With no proposed change, kit 1 now measures the problem first instead of inventing a fix. This keeps observations separate from guesses. Business opportunities, customer discovery, pricing and viability analysis are outside Free. Existing copies retain their original terms.
+**최근 30일 무료판** · 오늘과 그 전 29일에 발생한 일만 다룹니다. 날짜나 ‘며칠 전’을 표시한 익명 기록을 직접 주세요. 반복 문제와 우선순위를 정리하고 근거가 있으면 업무 개선 아이디어 한 가지를 제안합니다. 개선안을 선택하면 시험 방법도 정리합니다.
 
-**무료판 2.1 변경점** · 일곱 명령은 그대로입니다. 팀이 개선안을 정하지 않았다면 ‘EI 실험 1’은 먼저 무엇을 어떻게 잴지 정리합니다. 팀이 개선안을 주면 그 안의 시험 방법까지 만듭니다. 확인한 문제와 추측한 해결책을 구분하기 위한 변경입니다. 사업 아이템 추천, 고객 발굴, 가격과 수익성 검토는 무료판에서 다루지 않습니다. 기존 사본의 이용 조건은 유지됩니다.
+**Changes since 2.1** · All seven commands remain. Older, future and undated records are excluded from analysis. The original occurrence date matters, not the date of copying. The built-in fictional demo needs no dates. This is an instruction for the assistant, not tamper-proof access control. It does not read chat history, reset weekly quotas, bill you or upgrade automatically. Existing copies retain their terms.
+
+**2.1에서 바뀐 점** · 명령 7개는 유지합니다. 오래된 기록과 미래 기록은 분석하지 않고 날짜가 없으면 확인을 요청합니다. 복사한 날짜로는 기간이 바뀌지 않습니다. 가상 예시는 날짜 없이 실행됩니다. 이 기간은 AI 지침으로 적용되며 기술적 접근 통제는 아닙니다. 주간 이용 횟수 제한은 EI에 없으며 AI 서비스 자체 한도는 별도입니다. 한도에 도달하면 분석이 중단될 수 있습니다. EI가 자동으로 결제하거나 구독을 바꾸지 않습니다.
 
 **Why I built Every Idea**
 
@@ -28,9 +30,9 @@ In an assistant that supports skills, load the [ei directory](ei/) and type **/E
 
 > /EI  
 > Goal: reduce review delays without shifting work to QA.  
-> A. In sprint 8, the reviewer waited a day for a test account.  
-> B. In sprint 9, QA waited three hours for a test account.  
-> A different team cut deployment time with a build cache.
+> A. 12 days ago, the reviewer waited a day for a test account.  
+> B. Yesterday, QA waited three hours for a test account.  
+> Today, a different team cut deployment time with a build cache.
 
 Expected reasoning: two incidents suggest an access bottleneck. The build cache result is unrelated. Keep adoption on hold. Measure how long access takes. If your team proposes requesting accounts at planning time, provide that change explicitly. Then compare similar tasks and check whether QA spends more time on setup.
 
@@ -62,7 +64,7 @@ No scripts, dependencies or accounts beyond your chosen assistant are required. 
 
 **EI 무료판**은 무료로 사용하고 자신이 쓸 사본을 수정할 수 있습니다. 유료판 EI Pro는 별도로 출시할 계획이며 자동 전환이나 자동 청구는 없습니다. 기존 사본에는 당시의 조건이 유지됩니다. [무료판 사용 조건](ei/LICENSE.md)을 확인하세요.
 
-This is the maintainer's public retrospective edition of Every Idea 2.1. It uses supplied notes only. It omits private history connectors, scoring automation and prototype execution. It does not claim validated business outcomes. Free to use and modify locally under the [custom terms](ei/LICENSE.md). Separate redistribution or sale requires permission. [Origin and changes](ei/NOTICE.md).
+This is the maintainer's public retrospective edition of Every Idea 2.2. It uses supplied notes only. It omits private history connectors, scoring automation and prototype execution. It does not claim validated business outcomes. Free to use and modify locally under the [custom terms](ei/LICENSE.md). Separate redistribution or sale requires permission. [Origin and changes](ei/NOTICE.md).
 
 ## Verify EI Free · 공식 배포본 확인
 
@@ -70,7 +72,7 @@ Start at **[shinchuljin77/every-idea-retrospectives](https://github.com/shinchul
 
 **공식 주소를 먼저 확인하세요.** 주소창에서 소유자와 저장소 이름을 대조하세요. 무료판은 이 설명서를 포함한 문서 5개로 구성됩니다. 별도 설치 프로그램, 결제, 비밀번호나 API 키를 요구하지 않습니다. 출처 문구를 복사한 사본이 공식판임을 보장하지 않습니다. 허용된 포크와 독자 개발은 존중합니다.
 
-[Fixed source for the four files below · 아래 네 파일의 기준본](https://github.com/shinchuljin77/every-idea-retrospectives/tree/2992651ecd1c2783cd01a853d219fd139cce4eb9) · [Report suspected impersonation · 사칭 의심 제보](https://github.com/shinchuljin77/every-idea-retrospectives/issues)
+[Fixed source for the four files below · 아래 네 파일의 기준본](https://github.com/shinchuljin77/every-idea-retrospectives/tree/bbd8ba41d177800b9c8de06ebc7a05f2abcd8de3) · [Report suspected impersonation · 사칭 의심 제보](https://github.com/shinchuljin77/every-idea-retrospectives/issues)
 
 Compare the extracted files from GitHub's **Download ZIP** before editing. In PowerShell, run the following from the extracted folder. Compare against the official repository, not a checksum supplied by a third party. A match confirms file content only. These files have no separate creator signature.
 
@@ -82,7 +84,7 @@ Get-FileHash -Algorithm SHA256 -LiteralPath .\EXAMPLES.md, .\ei\LICENSE.md, .\ei
 
 | File | SHA-256 |
 |---|---|
-| EXAMPLES.md | 0c02219d0c7feb916d5b7969d1365d6050c1b24154f12fe234f66cae8a7d1d04 |
+| EXAMPLES.md | aa7cf1e359ec3e39a7e2585f4a532affa5da60a0f7c0ddbb8472364ff2e7fa66 |
 | ei/LICENSE.md | e7f06e6fd04bb3bd88d1a5f51127c57bcf4194d871105a824ddc7f58b1c31352 |
-| ei/NOTICE.md | 464a3cb0cdadd229f91a9d429cf75c99fa39a2bd37118aed2135096bf46081ec |
-| ei/SKILL.md | dca7c7b6ac404d12cec02cdadd6279ba1cb9a5478fab7f4fc24bd856ac4e946b |
+| ei/NOTICE.md | f0dc7d4d78b58e351d2ff7b0341dbdb23e9c7d3d83f63edfbc2bc0b4269a5e0c |
+| ei/SKILL.md | 6a905c7d903f4f22e4d829f9e2b8857fc7f59e42ee638a0818c1354dcf50ef42 |
