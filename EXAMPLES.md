@@ -29,4 +29,10 @@ Sensitive input stops even a demo. Use fictional data only.
 
 - On 2026-12-23 the window is 2026-12-17 through 2026-12-23. Include both. Exclude December 16 and December 24. Exclude undated items without quoting them or asking for dates.
 - On 2024-03-01 include February 24 and February 29. A February 23 event copied today stays outside.
-- “어제 재고표 수기 입력에 1시간, 오늘 다른 주문 입력에 2시간 걸렸어.” 두 기록을 구분하고 근거가 있는 업무 개선안 한 가지만 잠정 제안한다. 별도 가격이나 구매 가설은 제시하지 않는다.
+- “어제 재고표 수기 입력에 1시간, 오늘 다른 주문 입력에 2시간 걸렸어.” 두 기록을 구분한다. 시간만으로 개선안을 만들지 않고 비교 단위를 묻는다. 별도 가격이나 구매 가설은 제시하지 않는다.
+
+
+### 같은 불편, 다른 아이디어
+/ei · A 사흘 전 종이 목록 찾기가 어려워 가나다순 색인을 생각했다. B 어제는 같은 목록에 색깔 탭을 생각했다. C 오늘 A를 다시 언급했다. D 오늘 다른 작업이 불편했지만 이유는 아직 모른다.
+
+색인(A·C)과 탭(B)을 별개로 표시한다. 목록 찾기의 불편은 한 항목에 연결하고 D도 보류로 남긴다. C를 새 사건으로 세지 않는다.
