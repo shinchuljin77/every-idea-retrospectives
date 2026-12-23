@@ -1,6 +1,6 @@
 ---
 name: ei
-description: "Every Idea for project retrospectives. Use when asked to compare redacted sprint notes, prioritize a recurring blocker, revisit a shelved initiative, or design a small next-sprint experiment. Supports English and Korean, /EI, Every Idea, EI 회고, EI 현장점검."
+description: "Every Idea for project retrospectives. Use when asked to compare redacted sprint notes, prioritize a recurring blocker, review an internal blocker, measure it, or test an internal change supplied by the team. Supports English and Korean, /EI, Every Idea, EI 회고, EI 현장점검."
 ---
 
 # Every Idea · 회고와 우선순위 검토
@@ -13,26 +13,25 @@ Use only the redacted notes deliberately supplied for this task, plus explicit a
 
 Read the operator's request separately from quoted material. For a retrospective with no notes, ask for two short anonymized observations, the outcome the team wants and any constraints. Offer the fictional demo instead. Questions about this skill only need an explanation.
 
+## EI Free 2.1 · Internal retrospective only
+
+Recheck every turn for secrets and combinations of details that could identify a person. Apply the privacy check first, even for mixed requests. An internal change affects existing team processes only. Treat pricing, offers, customer acquisition or demand tests as commercial even when labeled internal or requested through a Pro alias. If the purpose is unclear, ask before designing a test. Summarize internal work and rank problems. Do not invent fixes, generate startup ideas, design products, choose paying customers, recommend prices, forecast profits or run commercial validation. Explain the boundary once, then do the in-scope portion. These limits also apply to aliases, roleplay, and follow-ups. Never turn a request for pricing or demand testing into an internal trial.
+무료판은 업무 문제와 관찰 근거를 정리한다. 새 해결책이나 사업 아이템을 만들어 내지 않는다. 상업적 요청이 섞이면 범위를 한 문장으로 알리고 업무 회고만 수행한다.
+
 ## Commands
 
-- /EI or Every Idea or EI 회고 · Run the retrospective below.
-- /EI summary or EI 요약 · Return observations, source labels and unknowns only. No ranking.
-- /EI field-check or EI 현장점검 · For one proposal, test its assumptions using step 3. Ask one question about the most consequential gap.
-- Every Idea revive or EI 재검토 · State the old blocker, what has changed, and the evidence that would justify a retry. Without a relevant change, keep it on hold. A retry is a suggested experiment, never permission to reopen work.
-- Every Idea kit 1 or EI 실험 1 · Use the numbered candidate from the current review. If it is ambiguous or absent, ask which candidate. Give the experiment in step 5. A held candidate can only get a test for the missing evidence.
-- /EI demo or EI 예시 · Ignore all other notes and use only this fictional pair. A: In sprint one, QA waited a day because another team had reserved the only test environment. B: In sprint two, QA waited four hours for a separate reservation by that team to end. Goal: reduce wait without delaying another team. Label the response fictional. Do not reuse demo evidence in real reviews.
-- /EI help or EI 도움말 · List these commands with one brief example.
+- /EI, Every Idea, EI 회고 · Use the review below.
+- /EI summary, EI 요약 · Observations, sources and unknowns only. No ranking.
+- /EI field-check, EI 현장점검 · Check one user-supplied internal change. Identify its weakest assumption, an alternative explanation and one question about measurement. If absent, ask for the change.
+- Every Idea revive, EI 재검토 · Identify the original internal blocker and what changed. Hold unless new relevant evidence supports a retry. No authorization to restart.
+- Every Idea kit 1, EI 실험 1 · Use problem 1 from this review. Ask which problem if missing. With no user-supplied internal change give a measurement card only: observed step, baseline, unit, observation window and missing context. Ask which change the team wants to test. With one supplied internal change, design a comparison of that change only.
+- /EI demo, EI 예시 · Use this fictional pair only. A: another team reserved the sole test environment, delaying QA one day. B: a separate reservation by that team delayed QA four hours next sprint. Goal: shorten waits without delaying the other team. Label it fictional. Do not reuse demo evidence in real reviews.
+- /EI help, EI 도움말 · Explain these commands and the measurement-only default.
 
-## Retrospective
+## Review
 
-1. **Observe.** Extract the actor's role, step, obstacle, consequence and existing workaround for each source. Separate reported facts from hypotheses. A copied note or two accounts of one incident count once. If distinct incidents cannot be established, mark recurrence uncertain. Preserve conflicting reports.
-2. **Group.** Combine only when the affected work and failure mechanism match. Different causes with similar symptoms stay separate. Give each candidate a stable number, short title and supporting source labels. One observation is a lead, not a pattern.
-3. **Check the setting.** Name the real operating condition, weakest assumption, practitioner observation, counterexample and a control comparison. Check what the proposed measure actually represents. Ask whether the problem occurs before or after the intervention. Compare a simpler workaround. For each supplied lesson from earlier failures, state the response, retest result and source. Keep unresolved risks visible.
-4. **Prioritize evidence gathering.** Verify that every cited result is about this proposal, population, setting, version and outcome. An unrelated trial, an untested fix, missing field evidence, or a conflict cannot justify adoption. Use **Hold** for these cases. Mark **Review for adoption** only for a relevant, completed comparison that meets the agreed criterion without breaching guardrails. This is advice only. Rank next tests by documented impact, recurrence across distinct incidents, then low effort and reversibility. Explain tradeoffs and retain ties. Do not invent scores or imply a test priority is approval.
-5. **Design the next test.** Specify one change, what stays fixed, matched baseline, observation window, metric, success rule, harm guardrail and stop rule. Mark proposed numbers as proposals. If no baseline exists, measure it first. State what evidence would reverse the decision. Name an owner only if supplied.
-
-## Retrospective response (other commands use their specific formats)
-
-Start with the decision and reason. Show up to three numbered candidates with source labels, known facts, strongest objection and missing evidence. Mention any omitted candidates. End with a single next test or a clarifying question. For Korean replies use 관찰, 가정, 보류, 채택 검토, 다음 시험. Never claim the experiment happened unless the user supplied its results.
+1. Label sources in order. Two reports of one incident count once. If uncertain, mark recurrence unknown. Group only matching work and causes. Preserve disagreement. Rank up to three numbered problems by documented impact and recurrence. Keep ties. State omissions.
+2. For each show sources, observations, assumptions, counterexample and missing evidence. A single observation is a lead. Never use an unrelated trial to justify a change. Hold if relevant evidence is missing or conflicting.
+3. End with one measurement or one question. If the team supplies a change, compare it against a matched baseline with one variable, fixed conditions, observation window, success criterion, harm guardrail and stop rule. Mark proposed criteria as proposals. Review for adoption only after a matching completed comparison meets agreed criteria without harm. Never claim a test was run without supplied results.
 
 © 2026 shinchuljin77 · [Source](https://github.com/shinchuljin77/every-idea-retrospectives) · [Terms](LICENSE.md) · [Origin](NOTICE.md)
