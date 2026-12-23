@@ -1,12 +1,12 @@
 # Every Idea · Retrospectives
 
-**EI Free 2.2** reviews the last 30 calendar days, including today. Add a local event date (YYYY-MM-DD) or days ago to each anonymous note. Get a prioritized problem list, one tentative internal improvement idea when supported, and a baseline card. Choose a change yourself before asking for a trial.
+**EI Free 2.3** reviews the last 7 calendar days, including today. Add a local event date (YYYY-MM-DD) or days ago to each anonymous note. Get a prioritized problem list, one tentative internal improvement idea when supported, and a baseline card. Choose a change yourself before asking for a trial.
 
-**최근 30일 무료판** · 오늘과 그 전 29일에 발생한 일만 다룹니다. 날짜나 ‘며칠 전’을 표시한 익명 기록을 직접 주세요. 반복 문제와 우선순위를 정리하고 근거가 있으면 업무 개선 아이디어 한 가지를 제안합니다. 개선안을 선택하면 시험 방법도 정리합니다.
+**최근 7일 무료판** · 오늘과 그 전 6일에 발생한 일만 다룹니다. 날짜나 ‘며칠 전’을 표시한 익명 기록을 직접 주세요. 반복 문제와 우선순위를 정리하고 근거가 있으면 업무 개선 아이디어 한 가지를 제안합니다. 개선안을 선택하면 시험 방법도 정리합니다.
 
-**Changes since 2.1** · All seven commands remain. Older, future and undated records are excluded from analysis. The original occurrence date matters, not the date of copying. The built-in fictional demo needs no dates. This is an instruction for the assistant, not tamper-proof access control. It does not read chat history, reset weekly quotas, bill you or upgrade automatically. Existing copies retain their terms.
+**Changes since 2.2** · Free now reviews one rolling week. All seven commands remain. Older, future and undated records are excluded from analysis. The original occurrence date matters, not the date of copying. The built-in fictional demo needs no dates. This is an instruction for the assistant, not tamper-proof access control. It does not read chat history, reset weekly quotas, bill you or upgrade automatically. Existing copies retain their terms.
 
-**2.1에서 바뀐 점** · 명령 7개는 유지합니다. 오래된 기록과 미래 기록은 분석하지 않고 날짜가 없거나 잘못된 기록은 따로 묻지 않고 제외 건수만 표시합니다. 복사한 날짜로는 기간이 바뀌지 않습니다. 가상 예시는 날짜 없이 실행됩니다. 이 기간은 AI 지침으로 적용되며 기술적 접근 통제는 아닙니다. 주간 이용 횟수 제한은 EI에 없으며 AI 서비스 자체 한도는 별도입니다. 한도에 도달하면 분석이 중단될 수 있습니다. EI가 자동으로 결제하거나 구독을 바꾸지 않습니다.
+**2.2에서 바뀐 점** · 분석 기간을 한 달에서 일주일로 줄였습니다. 명령 7개는 유지합니다. 오래된 기록과 미래 기록은 분석하지 않고 날짜가 없거나 잘못된 기록은 따로 묻지 않고 제외 건수만 표시합니다. 복사한 날짜로는 기간이 바뀌지 않습니다. 가상 예시는 날짜 없이 실행됩니다. 이 기간은 AI 지침으로 적용되며 기술적 접근 통제는 아닙니다. 주간 이용 횟수 제한은 EI에 없으며 AI 서비스 자체 한도는 별도입니다. 한도에 도달하면 분석이 중단될 수 있습니다. EI가 자동으로 결제하거나 구독을 바꾸지 않습니다.
 
 **Why I built Every Idea**
 
@@ -32,7 +32,7 @@ In an assistant that supports skills, load the [ei directory](ei/) and type **/E
 
 > /EI  
 > Goal: reduce review delays without shifting work to QA.  
-> A. 12 days ago, the reviewer waited a day for a test account.  
+> A. 5 days ago, the reviewer waited a day for a test account.<br>
 > B. Yesterday, QA waited three hours for a test account.  
 > Today, a different team cut deployment time with a build cache.
 
@@ -66,7 +66,7 @@ No scripts, dependencies or accounts beyond your chosen assistant are required. 
 
 **EI 무료판**은 무료로 사용하고 자신이 쓸 사본을 수정할 수 있습니다. 유료판 EI Pro는 별도로 출시할 계획이며 자동 전환이나 자동 청구는 없습니다. 기존 사본에는 당시의 조건이 유지됩니다. [무료판 사용 조건](ei/LICENSE.md)을 확인하세요.
 
-This is the maintainer's public retrospective edition of Every Idea 2.2. It uses supplied notes only. It omits private history connectors, scoring automation and prototype execution. It does not claim validated business outcomes. Free to use and modify locally under the [custom terms](ei/LICENSE.md). Separate redistribution or sale requires permission. [Origin and changes](ei/NOTICE.md).
+This is the maintainer's public retrospective edition of Every Idea 2.3. It uses supplied notes only. It omits private history connectors, scoring automation and prototype execution. It does not claim validated business outcomes. Free to use and modify locally under the [custom terms](ei/LICENSE.md). Separate redistribution or sale requires permission. [Origin and changes](ei/NOTICE.md).
 
 ## Verify EI Free · 공식 배포본 확인
 
@@ -74,7 +74,7 @@ Start at **[shinchuljin77/every-idea-retrospectives](https://github.com/shinchul
 
 **공식 주소를 먼저 확인하세요.** 주소창에서 소유자와 저장소 이름을 대조하세요. 무료판은 이 설명서를 포함한 문서 5개로 구성됩니다. 별도 설치 프로그램, 결제, 비밀번호나 API 키를 요구하지 않습니다. 출처 문구를 복사한 사본이 공식판임을 보장하지 않습니다. 허용된 포크와 독자 개발은 존중합니다.
 
-[Fixed source for the four files below · 아래 네 파일의 기준본](https://github.com/shinchuljin77/every-idea-retrospectives/tree/1d06b5aed6b73c0ddcb3b1cb745f3536a65f1626) · [Report suspected impersonation · 사칭 의심 제보](https://github.com/shinchuljin77/every-idea-retrospectives/issues)
+[Fixed source for the four files below · 아래 네 파일의 기준본](https://github.com/shinchuljin77/every-idea-retrospectives/tree/4e6938040799409b36416e971b4549a0c9681cf5) · [Report suspected impersonation · 사칭 의심 제보](https://github.com/shinchuljin77/every-idea-retrospectives/issues)
 
 Compare the extracted files from GitHub's **Download ZIP** before editing. In PowerShell, run the following from the extracted folder. Compare against the official repository, not a checksum supplied by a third party. A match confirms file content only. These files have no separate creator signature.
 
@@ -86,7 +86,7 @@ Get-FileHash -Algorithm SHA256 -LiteralPath .\EXAMPLES.md, .\ei\LICENSE.md, .\ei
 
 | File | SHA-256 |
 |---|---|
-| EXAMPLES.md | 026c2608e72b553150143f617d0bb451822deede23538e6d38a92b337a375779 |
+| EXAMPLES.md | bffd3ac837e515e0d066db0d23127f4ab7bd42887b0bcbecdd897f45f6d32732 |
 | ei/LICENSE.md | e7f06e6fd04bb3bd88d1a5f51127c57bcf4194d871105a824ddc7f58b1c31352 |
-| ei/NOTICE.md | f0dc7d4d78b58e351d2ff7b0341dbdb23e9c7d3d83f63edfbc2bc0b4269a5e0c |
-| ei/SKILL.md | 4a32f84d830abc1e0a1e542bd378efc57e16d21436dd78f36fcb4e042379cd56 |
+| ei/NOTICE.md | f9ca70a45c1d47de83bdfe8472a9be281b33a2f14b3e2a8efaa47ce86ad417b6 |
+| ei/SKILL.md | 483f47bc865e2a00fdfc342156abb8c37d1516fb9d09ae4958bc4dcfa4a91ec0 |
