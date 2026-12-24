@@ -141,7 +141,7 @@ Start at **[shinchuljin77/every-idea-retrospectives](https://github.com/shinchul
 
 **공식 주소를 먼저 확인하세요.** 주소창에서 소유자와 저장소 이름을 대조하세요. 무료판은 이 설명서를 포함한 문서 5개, 채팅용 지침 2개, `ei` 폴더를 묶은 `ei.zip`, 줄바꿈 설정 파일 `.gitattributes`로 구성됩니다. 별도 설치 프로그램, 결제, 비밀번호나 API 키를 요구하지 않습니다. 출처 문구를 복사한 사본이 공식판임을 보장하지 않습니다. 허용된 포크와 독자 개발은 존중합니다.
 
-[Fixed source for the files below · 아래 파일의 기준본](https://github.com/shinchuljin77/every-idea-retrospectives/tree/54cba309bd63ec09e2d7b1e12de6951fb1cceb31) · [Report suspected impersonation · 사칭 의심 제보](https://github.com/shinchuljin77/every-idea-retrospectives/issues)
+[Fixed source for the files below · 아래 파일의 기준본](https://github.com/shinchuljin77/every-idea-retrospectives/tree/ae706493180340ec9982ccb03106388c4121f35e) · [Report suspected impersonation · 사칭 의심 제보](https://github.com/shinchuljin77/every-idea-retrospectives/issues)
 
 Compare the extracted files from GitHub's **Download ZIP** before editing. In PowerShell, run the following from the extracted folder. Compare against the official repository, not a checksum supplied by a third party. A match confirms file content only. These files have no separate creator signature.
 
@@ -154,10 +154,10 @@ Get-FileHash -Algorithm SHA256 -LiteralPath .\.gitattributes, .\EXAMPLES.md, .\e
 | File | SHA-256 |
 |---|---|
 | .gitattributes | 920c8b8cfbdd93e20aa7bb9b18f251bfffddb0f93ad2c843f8a691bc55d935eb |
-| EXAMPLES.md | 870f4611c758bd1d159be8b4ff4b187cdcf48018f2905ca5a1e0891bfe2a14b3 |
+| EXAMPLES.md | 3e8d2cda106ab5743c0a29cbc81d7933cb736368b4ca68a9a5413b2c476e9a7b |
 | ei/LICENSE.md | e7f06e6fd04bb3bd88d1a5f51127c57bcf4194d871105a824ddc7f58b1c31352 |
 | ei/NOTICE.md | 610616b884a75215b351d02dd8c89d0c1fe74d90372bafb51e2ec530997caefc |
-| ei/SKILL.md | 915bd7232eed725af1a0c775e647dd887024fcbbd83c1bbf8576159972deced7 |
-| chat/ei.ko.txt | 3a7b6a503571c4408e94620a4a380d7e800f1491d1c77ee582a98458eca299a1 |
-| chat/ei.en.txt | c842c748b7962b94d599e8a64f257d154d4925bbf2aabbbdee369f46e1587946 |
-| download/ei.zip | 87ce4ac42d8ae1c5825d23282f7c44b31693cc177f50ef3c1641bcc0fc848b85 |
+| ei/SKILL.md | 49a55b83497ec5b7a65a856a9b7e0ba840e299abae5b6c9bed9b54bbc2161df2 |
+| chat/ei.ko.txt | bdac827beea4fa13957430bae90274bfecd4a59ef5f7109a32f55f0101ff915c |
+| chat/ei.en.txt | 560857a976db473b11c1b933a9568d073c66c6e73965c426f7070dbd7cf43de0 |
+| download/ei.zip | 77d4912ab1cd002220bd65522654a1059433971238de44a1291edca80f8eeb5f |
