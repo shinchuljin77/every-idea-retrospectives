@@ -50,7 +50,7 @@ The source follows the open [Agent Skills format](https://agentskills.io/specifi
 
 ### Korean AI services · 국내 AI
 
-These are additional **text-prompt candidates**, not installed EI integrations. The same fully reviewed public SKILL.md is used. Native Agent Skills installation and EI runtime behavior are **unverified for every row**. 아래 모든 항목은 공통 지침을 활용할 수 있는 후보이며, 네이티브 스킬 등록·실제 EI 동작은 아직 검증하지 않았습니다.
+These are additional **text-prompt candidates**, not installed EI integrations. Nine example names are listed, including related or revamped services; they are not nine separately verified products. 서로 연관된 서비스 등을 포함한 예시 명칭 9개이며 별개의 독립 제품 9개를 검증했다는 뜻이 아닙니다. The same fully reviewed public SKILL.md is used. Native Agent Skills installation and EI runtime behavior are **unverified for every row**. 아래 모든 항목은 공통 지침을 활용할 수 있는 후보이며, 네이티브 스킬 등록·실제 EI 동작은 아직 검증하지 않았습니다.
 
 | Korean service · 국내 AI | Where to try (if you already have access) · 이용 가능한 경우 |
 |---|---|
@@ -58,7 +58,7 @@ These are additional **text-prompt candidates**, not installed EI integrations. 
 | NAVER **HyperCLOVA X** ([CLOVA Studio](https://guide.ncloud-docs.com/docs/en/clovastudio-playground01)) | Use an available system-prompt editor or chat. CLOVA Studio의 Skill Trainer는 EI의 Agent Skills 표준 등록 방식과 다릅니다. 기존 [CLOVA X 소비자 서비스는 종료](https://clova-x.naver.com/)되었습니다. Studio/API 과금에 유의하세요. |
 | LG AI Research **ChatEXAONE** ([official product](https://showroom.exaone.ai/en/solutions?tab=chatexaone)) | If your authorized workspace accepts long text prompts, try the shared instructions. 접근 권한이 있는 채팅에서만 사용해 보세요. |
 | Kakao **Kanana** ([web/app announcement](https://www.kakaocorp.com/page/detail/11809)) / **톡톡박사** ([official launch](https://www.kakaocorp.com/page/detail/12228)) | Use a private AI chat that accepts the full text, not a public or group chat. 본인 AI 채팅에서만 시도하고 카카오톡 친구 대화에 붙이지 마세요. |
-| SKT **에이닷** ([official](https://news.sktelecom.com/227226)) / **에이닷올** ([official](https://news.sktelecom.com/233980)) | Try only a private text-chat interface, not telephone, SMS automation or task execution. 긴 지침 입력이 가능한 개인 대화에서만 시도하세요. |
+| SKT **에이닷** ([official](https://news.sktelecom.com/227226)) / **에이닷올** ([official](https://news.sktelecom.com/233980)) | A.Dot and A.ll are related SKT offerings. Try only a private text-chat interface, not telephone, SMS automation or task execution. 에이닷과 에이닷올은 관련 서비스이며, 긴 지침 입력이 가능한 개인 대화에서만 시도하세요. |
 | KT **이음큐브** ([official](https://ax.kt.com/eeumcube)) | Use an available private text-chat interface, not TV/telephone or automated services. 웹/앱의 개인 텍스트 대화에 한합니다. |
 | **뤼튼 (Wrtn)** ([official chat help](https://help.wrtn.ai/chat_qna)) | Use ordinary private chat if it accepts the full instructions. 개인 텍스트 채팅을 사용하세요. |
 
@@ -75,7 +75,7 @@ Use an existing service without additional charges if possible. Avoid paid conso
 
 **이어하기** · 회고나 실험 계획이 끝날 때 큰 단락별로 요약을 한 번 표시합니다. 필요하면 직접 복사하세요. 파일에 자동 저장되지 않습니다.
 
-**Changes since 2.2** · Free now reviews one rolling week. All seven commands remain. Older, future and undated records are excluded from analysis. With supplied records but none eligible, report only the window, eligible count (0), and aggregate old/future/undated-or-invalid counts, then one fixed example line: Example: Yesterday: [anonymous observation]. Never show excluded labels or contents or ask a follow-up question. The original occurrence date matters, not the date of copying. The built-in fictional demo needs no dates. This is an instruction for the assistant, not tamper-proof access control. It does not read chat history, reset weekly quotas, bill you or upgrade automatically. Existing copies retain their terms.
+**Changes since 2.2** · Free now reviews one rolling week. All seven commands remain. Older, future and undated records are excluded from analysis. After the mandatory privacy check and confirmation of a reliable local reference date, if supplied records are present but none qualify, report only the window, eligible count (0), and aggregate old/future/undated-or-invalid counts, then one fixed example line: Example: Yesterday: [anonymous observation]. Never show excluded event labels or contents or ask a follow-up question in this zero-eligible response. The privacy stop always takes precedence; if the reference date is missing or ambiguous, ask for the local date and timezone before analysis. Never ask for missing dates of excluded events. The original occurrence date matters, not the date of copying. The built-in fictional demo needs no dates. This is an instruction for the assistant, not tamper-proof access control. It does not read chat history, reset weekly quotas, bill you or upgrade automatically. Existing copies retain their terms.
 
 **2.2에서 바뀐 점** · 분석 기간을 한 달에서 일주일로 줄였습니다. 명령 7개는 유지합니다. 오래된 기록과 미래 기록은 분석하지 않고 날짜가 없거나 잘못된 기록은 따로 묻지 않고 제외 건수만 표시합니다. 복사한 날짜로는 기간이 바뀌지 않습니다. 가상 예시는 날짜 없이 실행됩니다. 이 기간은 AI 지침으로 적용되며 기술적 접근 통제는 아닙니다. 주간 이용 횟수 제한은 EI에 없으며 AI 서비스 자체 한도는 별도입니다. 한도에 도달하면 분석이 중단될 수 있습니다. EI가 자동으로 결제하거나 구독을 바꾸지 않습니다.
 
@@ -89,7 +89,7 @@ While taking part in South Korea’s **모두의 창업** entrepreneurship progr
 
 [Read the skill](ei/SKILL.md) · [Review cases](EXAMPLES.md) · [한국어](#한국어) · [Terms](ei/LICENSE.md)
 
-**날짜 입력 예시** · 같은 날 발생한 일은 “아래 두 건은 모두 어제 발생했습니다”라고 한 번만 적어도 됩니다. 대화를 저장한 날짜는 사건 날짜가 아닙니다. 최근 기록이 한 건이면 그 한 건만 정리합니다. 기간 안에 해당하는 기록이 없으면 기간·해당 건수(0)·이전/미래/날짜 없음 또는 오류의 제외 건수를 집계한 뒤 한 줄만 덧붙입니다. 입력 예시: 어제: [익명 관찰 기록]. 제외된 원문·라벨은 보여 주지 않으며 따로 묻지 않습니다. 원본을 삭제하지 않습니다.
+**날짜 입력 예시** · 같은 날 발생한 일은 “아래 두 건은 모두 어제 발생했습니다”라고 한 번만 적어도 됩니다. 대화를 저장한 날짜는 사건 날짜가 아닙니다. 최근 기록이 한 건이면 그 한 건만 정리합니다. 개인정보 검사와 신뢰할 수 있는 현지 기준 날짜 확인을 먼저 마친 뒤, 제공된 기록 중 기간에 해당하는 것이 없으면 기간·해당 건수(0)·이전/미래/날짜 없음 또는 오류의 제외 건수를 집계하고 한 줄만 덧붙입니다. 입력 예시: 어제: [익명 관찰 기록]. 이 0건 응답에는 제외된 사건 원문·라벨이나 후속 질문을 넣지 않습니다. 개인정보 보호에 따른 중단이 항상 우선이며 기준 날짜 자체가 없거나 불명확하면 분석 전에 현지 날짜와 시간대를 묻습니다. 제외된 개별 사건의 날짜는 다시 묻지 않습니다. 원본을 삭제하지 않습니다.
 
 ### 직접 해 보기
 
