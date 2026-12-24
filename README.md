@@ -1,6 +1,56 @@
 # Every Idea · 대화 속에서 놓친 아이디어 찾기
 
-**EI Free 2.7** · Type `/ei` with dated, anonymous notes from the last seven days, including today. Recover passing thoughts and connect ideas across conversations, even when nothing went wrong. See every distinct idea and its check, then review what happened and which idea to try first. A star highlights a promising difference within your notes only. Ask for details by ID.
+최근 7일 동안 있었던 일이나 스친 생각을 적으면, 놓친 아이디어와 먼저 시험할 것을 골라 줍니다. 무료이며 문서만으로 동작합니다.
+
+Write down what happened in the last seven days. EI recovers the ideas you passed over and suggests what to try first. Free, instructions only.
+
+## 3분 설치 · 쓰는 AI를 고르세요
+
+| 쓰는 AI | 설치 | 첫 실행 |
+|---|---|---|
+| **아무 AI 채팅** (ChatGPT, Gemini, Grok, DeepSeek 등, 휴대폰 포함) | 설치 없음. [채팅용 지침](https://raw.githubusercontent.com/shinchuljin77/every-idea-retrospectives/main/chat/ei.ko.txt)을 전부 복사해 새 대화에 붙여넣기 | `예시` |
+| **Claude 앱** (웹·데스크톱) | [ei.zip](https://github.com/shinchuljin77/every-idea-retrospectives/raw/main/download/ei.zip)을 받아 풀지 않고 업로드 ([메뉴 위치](#claude-앱에-올리기)) | `EI 예시` |
+| **Claude Code** | `ei` 폴더를 `~/.claude/skills/`에 복사 | `/ei demo` |
+| **Codex** | `ei` 폴더를 `~/.agents/skills/`에 복사 | `$ei demo` |
+| **Gemini CLI · Cursor · GitHub Copilot CLI · Grok Build** | `ei` 폴더를 `~/.agents/skills/`에 복사 | `ei 스킬로 EI 예시 보여줘` |
+
+`ei` 폴더는 [ei.zip](https://github.com/shinchuljin77/every-idea-retrospectives/raw/main/download/ei.zip)을 풀면 나옵니다. 복사한 뒤 최종 경로가 `skills/ei/SKILL.md`인지 확인하고 **새 대화**를 여세요. Windows에서 `~`는 `C:\Users\내이름`입니다. 이미 `ei`라는 스킬이 있으면 덮어쓰지 말고 먼저 다른 곳으로 옮기세요.
+
+어느 방법이든 잘 안 되면 첫 줄의 채팅용 지침을 쓰세요. 스킬 기능이 없는 AI에서도 쓸 수 있습니다.
+
+**예시를 봤다면** 내 이야기를 **날짜와 함께** 적으세요. 날짜가 없는 일은 분석하지 않습니다.
+
+> 어제 열쇠를 찾느라 10분 늦었어. 오늘은 장보기 목록을 집에 두고 왔어.
+
+### Claude 앱에 올리기
+
+1. **Settings → Capabilities**에서 **Code execution and file creation**을 켭니다. 새 화면에서는 **Create and edit files**로 표시됩니다.
+2. 사이드바의 **Plugins → Add → Upload plugin**에서 `ei.zip`을 고릅니다. 사이드바에 **Customize**가 보이면 **Customize → Skills → + → Create skill → Upload a skill**입니다.
+3. 새 대화에서 `EI 예시`라고 적습니다.
+
+회사·팀 계정은 관리자가 스킬을 허용해야 합니다. 휴대폰 앱에서 직접 올릴 수 있는지는 공식 안내에 없어 확인하지 못했습니다. ChatGPT에도 스킬 업로드가 있지만 요금제와 앱에 따라 다르므로 채팅용 지침을 권합니다.
+
+## Install in 3 minutes
+
+| Your AI | Install | First run |
+|---|---|---|
+| **Any AI chat** (ChatGPT, Gemini, Grok, DeepSeek and others, phones included) | Nothing to install. Copy all of the [chat prompt](https://raw.githubusercontent.com/shinchuljin77/every-idea-retrospectives/main/chat/ei.en.txt) into a new chat | `demo` |
+| **Claude app** (web, desktop) | Download [ei.zip](https://github.com/shinchuljin77/every-idea-retrospectives/raw/main/download/ei.zip), keep it zipped and upload it | `EI demo` |
+| **Claude Code** | Copy the `ei` folder into `~/.claude/skills/` | `/ei demo` |
+| **Codex** | Copy the `ei` folder into `~/.agents/skills/` | `$ei demo` |
+| **Gemini CLI, Cursor, GitHub Copilot CLI, Grok Build** | Copy the `ei` folder into `~/.agents/skills/` | `Use the ei skill to show the EI demo` |
+
+Extract [ei.zip](https://github.com/shinchuljin77/every-idea-retrospectives/raw/main/download/ei.zip) to get the `ei` folder. The final path must end in `skills/ei/SKILL.md`. Start a **new session**. On Windows `~` is `C:\Users\yourname`. If a skill named `ei` already exists, move it elsewhere first instead of overwriting it.
+
+**Claude app upload.** Turn on **Code execution and file creation** (or **Create and edit files**) under **Settings → Capabilities**. Then use **Plugins → Add → Upload plugin**, or **Customize → Skills → + → Create skill → Upload a skill** if your sidebar shows Customize. Work accounts may need an owner to allow skills. Uploading from the phone app is unconfirmed. ChatGPT skill uploads depend on your plan and app, so the chat prompt is the safer start there.
+
+**Then add your own notes with dates.** Undated notes are not analyzed. Example: “Yesterday I was 10 minutes late looking for my keys.”
+
+<sub>Menus and folders checked 2026-12-24 against vendor documentation or published guides: [Claude](https://support.claude.com/en/articles/12512180-use-skills-in-claude) · [Codex and ChatGPT](https://learn.chatgpt.com/docs/build-skills.md) · [Gemini CLI](https://github.com/google-gemini/gemini-cli/blob/main/docs/cli/skills.md) · [Cursor](https://cursor.com/docs/skills.md) · [GitHub Copilot CLI](https://docs.github.com/en/copilot/how-tos/copilot-cli/customize-copilot/add-skills) · [Grok Build](https://github.com/xai-org/grok-build/blob/main/crates/codegen/xai-grok-pager/docs/user-guide/08-skills.md). Folder placement follows those pages. Each app was not individually tested.</sub>
+
+## About · 소개
+
+**EI Free 2.7.1** · Type `/ei` with dated, anonymous notes from the last seven days, including today. Recover passing thoughts and connect ideas across conversations, even when nothing went wrong. See every distinct idea and its check, then review what happened and which idea to try first. A star highlights a promising difference within your notes only. Ask for details by ID.
 
 **무심코 한 말에서 아이디어를 다시 찾습니다.** · `/ei`와 함께 오늘까지 7일 동안 있었던 일을 날짜와 함께 익명으로 적어 주세요. 각 아이디어에 비교 조건, 확인할 변화, 성공과 중단 기준을 붙입니다. 회고에서 반복 횟수와 실제 영향을 살펴 먼저 시험할 후보와 이유를 알려 줍니다.
 
@@ -67,19 +117,13 @@ Possible first idea: add a test-account readiness check before review handoff. T
 | Every Idea revive | The old blocker and evidence needed to reconsider |
 | /EI help | Commands and an example |
 
-## Install
-
-1. Download this repository with **Code → Download ZIP** and extract it. Inspect [SKILL.md](ei/SKILL.md).
-2. Copy the complete **ei** folder into the skills directory supported by your assistant. For a project using Codex, the resulting path is **.agents/skills/ei/SKILL.md**. If another skill named ei is present, use a separate test project. Do not overwrite it.
-3. Start a new session, explicitly select the ei skill and try **/EI demo**. Host command menus vary. If your assistant has no skill loader, paste the instructions from SKILL.md into a new chat and then send the example.
-
 No scripts, dependencies or accounts beyond your chosen assistant are required. The skill is a set of instructions, not an access control mechanism. Only submit anonymized notes you are allowed to share. Your assistant's data policies, limits and charges still apply. Results depend on the model. A human must check sources and decide whether to act.
 
 ## 한국어
 
 회고 기록에서 반복된 문제와 확인할 지표를 정리합니다. 같은 사건의 여러 보고는 한 번만 세고, 다른 작업의 성공 사례는 채택 근거에서 제외합니다.
 
-저장소 ZIP을 풀고 **ei** 폴더를 사용 중인 AI의 스킬 폴더에 복사하세요. 기존 ei가 있다면 별도 시험 프로젝트를 사용하세요. 새 대화에서 스킬을 선택한 다음 **EI 예시**를 입력합니다. **EI 회고**, **EI 현장점검**, **EI 실험 1**, **EI 재검토**도 사용할 수 있습니다. 이름과 민감한 정보를 지운 메모만 사용하세요. 결과는 사람이 확인해야 합니다.
+설치는 [3분 설치](#3분-설치--쓰는-ai를-고르세요)를 보세요. **EI 회고**, **EI 현장점검**, **EI 실험 1**, **EI 재검토**도 사용할 수 있습니다. 이름과 민감한 정보를 지운 메모만 사용하세요. 결과는 사람이 확인해야 합니다.
 
 ## Scope and terms
 
@@ -87,27 +131,30 @@ No scripts, dependencies or accounts beyond your chosen assistant are required. 
 
 **EI 무료판**은 무료로 사용하고 자신이 쓸 사본을 수정할 수 있습니다. 유료판 EI Pro는 별도로 출시할 계획이며 자동 전환이나 자동 청구는 없습니다. 기존 사본에는 당시의 조건이 유지됩니다. [무료판 사용 조건](ei/LICENSE.md)을 확인하세요.
 
-This is the maintainer's public retrospective edition of Every Idea 2.7. It uses supplied notes only. It omits private history connectors, scoring automation and prototype execution. It does not claim validated business outcomes. Free to use and modify locally under the [custom terms](ei/LICENSE.md). Separate redistribution or sale requires permission. [Origin and changes](ei/NOTICE.md).
+This is the maintainer's public retrospective edition of Every Idea 2.7.1. It uses supplied notes only. It omits private history connectors, scoring automation and prototype execution. It does not claim validated business outcomes. Free to use and modify locally under the [custom terms](ei/LICENSE.md). Separate redistribution or sale requires permission. [Origin and changes](ei/NOTICE.md).
 
 ## Verify EI Free · 공식 배포본 확인
 
-Start at **[shinchuljin77/every-idea-retrospectives](https://github.com/shinchuljin77/every-idea-retrospectives)**. Check the owner and repository name in the address bar. This edition contains five Markdown files, including this README. It requires no installer, payment, password or API key. A fork or modified copy is not an official release merely because it carries these notices. Independent implementations and permitted forks remain welcome.
+Start at **[shinchuljin77/every-idea-retrospectives](https://github.com/shinchuljin77/every-idea-retrospectives)**. Check the owner and repository name in the address bar. This edition contains five Markdown files including this README, two chat prompts and `ei.zip`, a zipped copy of the `ei` folder. It requires no installer, payment, password or API key. A fork or modified copy is not an official release merely because it carries these notices. Independent implementations and permitted forks remain welcome.
 
-**공식 주소를 먼저 확인하세요.** 주소창에서 소유자와 저장소 이름을 대조하세요. 무료판은 이 설명서를 포함한 문서 5개로 구성됩니다. 별도 설치 프로그램, 결제, 비밀번호나 API 키를 요구하지 않습니다. 출처 문구를 복사한 사본이 공식판임을 보장하지 않습니다. 허용된 포크와 독자 개발은 존중합니다.
+**공식 주소를 먼저 확인하세요.** 주소창에서 소유자와 저장소 이름을 대조하세요. 무료판은 이 설명서를 포함한 문서 5개, 채팅용 지침 2개, `ei` 폴더를 묶은 `ei.zip`으로 구성됩니다. 별도 설치 프로그램, 결제, 비밀번호나 API 키를 요구하지 않습니다. 출처 문구를 복사한 사본이 공식판임을 보장하지 않습니다. 허용된 포크와 독자 개발은 존중합니다.
 
-[Fixed source for the four files below · 아래 네 파일의 기준본](https://github.com/shinchuljin77/every-idea-retrospectives/tree/94d40f8b661c234c2b584371ad90fb70f4621722) · [Report suspected impersonation · 사칭 의심 제보](https://github.com/shinchuljin77/every-idea-retrospectives/issues)
+[Fixed source for the files below · 아래 파일의 기준본](https://github.com/shinchuljin77/every-idea-retrospectives/tree/2dea9d6966342a00d844a04c57c5ebb5b4ecd111) · [Report suspected impersonation · 사칭 의심 제보](https://github.com/shinchuljin77/every-idea-retrospectives/issues)
 
 Compare the extracted files from GitHub's **Download ZIP** before editing. In PowerShell, run the following from the extracted folder. Compare against the official repository, not a checksum supplied by a third party. A match confirms file content only. These files have no separate creator signature.
 
 GitHub에서 받은 ZIP을 풀고 수정하기 전에 해당 폴더의 PowerShell에서 아래 명령을 실행하세요. 공식 저장소의 값과 다르면 사용을 멈추고 원본을 다시 확인하세요. 줄바꿈 변환으로도 값이 달라집니다. 검증값은 파일 일치 여부만 보여 줍니다. 제작자의 별도 전자서명은 없습니다. 공개 제보에는 공개 주소만 적고 개인 기록이나 유료 파일은 올리지 마세요.
 
 ~~~powershell
-Get-FileHash -Algorithm SHA256 -LiteralPath .\EXAMPLES.md, .\ei\LICENSE.md, .\ei\NOTICE.md, .\ei\SKILL.md | Format-List Path,Hash
+Get-FileHash -Algorithm SHA256 -LiteralPath .\EXAMPLES.md, .\ei\LICENSE.md, .\ei\NOTICE.md, .\ei\SKILL.md, .\chat\ei.ko.txt, .\chat\ei.en.txt, .\download\ei.zip | Format-List Path,Hash
 ~~~
 
 | File | SHA-256 |
 |---|---|
-| EXAMPLES.md | ef5376d90b71163b2b098b09a9e575bfabea814a284b5ca2663dc4e8a175949b |
+| EXAMPLES.md | 5c11ce29addc6648bc903f10cf0eeb4b1fbff1d76406c2461fe317a95fc5c7ba |
 | ei/LICENSE.md | e7f06e6fd04bb3bd88d1a5f51127c57bcf4194d871105a824ddc7f58b1c31352 |
-| ei/NOTICE.md | c378ff093e24d30db82ba8a65997579d1973c2c7b938d614a01d78872b8a45b1 |
-| ei/SKILL.md | 3b71f246621badde3b9b40a67b8569d4fcca6e3b132de164122a6ca4a6ea455a |
+| ei/NOTICE.md | 01d1ae44d797f41321930a355b580cc8aab52126f63d59346fe97d4c00657d1e |
+| ei/SKILL.md | c0c0982104992ddb4ae38089f0539faa3cc66ba464cb0f46b7ff6010210e7bff |
+| chat/ei.ko.txt | 11ca7cb043d38aa6b3f47083a0db16ea9d8009148b5187d04c97fcd145e7d2fa |
+| chat/ei.en.txt | 54c2c46259343d6e7c08f0a16a051feb485fa0a21e67a76cfc4743079dce4db2 |
+| download/ei.zip | 1ac812ee5fbfcd6a58ed14b19546378fdf229be4618b9906a6ae530d594445d7 |
