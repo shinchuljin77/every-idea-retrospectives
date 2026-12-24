@@ -21,7 +21,7 @@ Choose one assistant. Inspect [SKILL.md](ei/SKILL.md) and [terms](ei/LICENSE.md)
 ### Claude app · 웹 / 모바일
 
 1. [Claude용 ZIP 다운로드 · Download Claude ZIP](EI-Free-2.7-Claude.zip?raw=true). Upload the ZIP as-is; 압축을 풀지 않습니다.
-2. On Claude web, enable file creation/code execution in Settings → Capabilities, then add the ZIP under Plugins (or Customize → Skills → Create skill → Upload a skill, depending on layout). 웹에서 설정 → 기능의 파일 생성/코드 실행을 켜고 Plugins 또는 Customize → Skills에서 ZIP을 등록·활성화하세요.
+2. On Claude web, enable **Code execution and file creation** (also called **Create and edit files**) in Settings → Capabilities. Open Plugins → Add → Upload plugin, choose the ZIP and enable it under Your plugins; in the legacy layout use Customize → Skills → + → + Create skill → Upload a skill, then enable it. 웹 설정 → 기능에서 코드 실행 및 파일 생성(또는 파일 생성 및 편집)을 켜세요. Plugins → Add → Upload plugin에서 ZIP을 올리고 Your plugins에서 활성화합니다. 이전 메뉴는 Customize → Skills → + → + Create skill → Upload a skill입니다.
 3. Open a new chat and type **EI 예시** or **EI demo**. 새 대화에서 실행합니다. Mobile: use the same account; direct mobile ZIP upload and cross-device availability are unverified, so register on the web first and check whether it appears on your phone. 모바일 앱에서 직접 ZIP 등록 및 기기 간 활성화는 미확인입니다.
 
 [Claude app Skills · 공식 안내](https://support.claude.com/en/articles/12512180-use-skills-in-claude) · [ZIP packaging · ZIP 규격](https://support.claude.com/en/articles/12512198-how-to-create-custom-skills). Official guidance covers individual Free, Pro, Max and Ultra with the relevant capability enabled; managed accounts may impose restrictions. Claude Free도 해당 기능이 활성화된 경우 공식 안내에 포함됩니다. 메뉴와 이용 한도는 계정별로 다를 수 있습니다.
@@ -48,11 +48,34 @@ The source follows the open [Agent Skills format](https://agentskills.io/specifi
 
 **Chat fallback · 스킬 등록 기능이 없는 AI:** In a new chat, paste the complete [SKILL.md](ei/SKILL.md) as instructions you want the assistant to follow, then try **EI 예시** with fictional notes. 새 채팅에 SKILL.md 전체 내용을 지침으로 넣고 **EI 예시**를 입력해 보세요. This is a one-chat prompt, not installation or future-session registration; typing /ei alone is not guaranteed to load it. 실제 등록·영구 저장·자동 작동을 보장하지 않습니다. Do not paste personal notes or passwords. EI itself does not automatically call another service or model.
 
+### Korean AI services · 국내 AI
+
+These are additional **text-prompt candidates**, not installed EI integrations. The same fully reviewed public SKILL.md is used. Native Agent Skills installation and EI runtime behavior are **unverified for every row**. 아래 모든 항목은 공통 지침을 활용할 수 있는 후보이며, 네이티브 스킬 등록·실제 EI 동작은 아직 검증하지 않았습니다.
+
+| Korean service · 국내 AI | Where to try (if you already have access) · 이용 가능한 경우 |
+|---|---|
+| Upstage **Solar Pro** ([model catalog](https://console.upstage.ai/docs/models/history), [Playground](https://console.upstage.ai/playground/chat)) | In an available chat, use the shared text instructions. 콘솔/Playground 이용료가 발생할 수 있어 별도 가입이나 API 이용은 필요하지 않습니다. |
+| NAVER **HyperCLOVA X** ([CLOVA Studio](https://guide.ncloud-docs.com/docs/en/clovastudio-playground01)) | Use an available system-prompt editor or chat. CLOVA Studio의 Skill Trainer는 EI의 Agent Skills 표준 등록 방식과 다릅니다. 기존 [CLOVA X 소비자 서비스는 종료](https://clova-x.naver.com/)되었습니다. Studio/API 과금에 유의하세요. |
+| LG AI Research **ChatEXAONE** ([official product](https://showroom.exaone.ai/en/solutions?tab=chatexaone)) | If your authorized workspace accepts long text prompts, try the shared instructions. 접근 권한이 있는 채팅에서만 사용해 보세요. |
+| Kakao **Kanana** ([web/app announcement](https://www.kakaocorp.com/page/detail/11809)) / **톡톡박사** ([official launch](https://www.kakaocorp.com/page/detail/12228)) | Use a private AI chat that accepts the full text, not a public or group chat. 본인 AI 채팅에서만 시도하고 카카오톡 친구 대화에 붙이지 마세요. |
+| SKT **에이닷** ([official](https://news.sktelecom.com/227226)) / **에이닷올** ([official](https://news.sktelecom.com/233980)) | Try only a private text-chat interface, not telephone, SMS automation or task execution. 긴 지침 입력이 가능한 개인 대화에서만 시도하세요. |
+| KT **이음큐브** ([official](https://ax.kt.com/eeumcube)) | Use an available private text-chat interface, not TV/telephone or automated services. 웹/앱의 개인 텍스트 대화에 한합니다. |
+| **뤼튼 (Wrtn)** ([official chat help](https://help.wrtn.ai/chat_qna)) | Use ordinary private chat if it accepts the full instructions. 개인 텍스트 채팅을 사용하세요. |
+
+**Any other text AI · 국내외 다른 텍스트 AI 공통 방법**
+
+1. Open the public [SKILL.md](ei/SKILL.md). Download, inspect, and copy its full text (UTF-8). 공개 파일 전체를 열어 확인하고 복사합니다.
+2. In a new private chat, paste it as instructions, or import that same file into a documented user-instructions feature if available. Ask the AI to apply the supplied instructions to fictional examples only, without tools or external actions. 새 개인 대화에 지침으로 붙여넣거나 해당 서비스가 공식 지원하는 사용자 지침에 같은 파일을 가져오세요. 가상 예시만, 도구 사용이나 외부 행동 없이 적용하도록 요청하세요.
+3. Enter **EI 예시** (or **EI demo**). If the host truncates the instructions, cannot follow them, or calls tools automatically, stop. Do not assume /ei registers anything. 지침이 잘리거나 준수하지 못하거나 자동 도구 호출이 일어나면 중단하세요. 일반 대화 방식은 등록이나 모든 서비스의 호환성을 보장하지 않습니다.
+
+Use an existing service without additional charges if possible. Avoid paid consoles, paid APIs, account signup, and data export merely to test EI. EI is free; provider fees, data policies and limits are separate. 가능하면 이미 이용 중인 서비스에서 추가 비용 없이 가상 예시로 먼저 확인하세요. 유료 콘솔/API, 새 가입이나 대화 내보내기는 EI 시험에 필요하지 않습니다.
+
+
 **Chat handoff** · Copy the short recap after a full review or experiment plan to resume later. No automatic file saving.
 
 **이어하기** · 회고나 실험 계획이 끝날 때 큰 단락별로 요약을 한 번 표시합니다. 필요하면 직접 복사하세요. 파일에 자동 저장되지 않습니다.
 
-**Changes since 2.2** · Free now reviews one rolling week. All seven commands remain. Older, future and undated records are excluded from analysis. The original occurrence date matters, not the date of copying. The built-in fictional demo needs no dates. This is an instruction for the assistant, not tamper-proof access control. It does not read chat history, reset weekly quotas, bill you or upgrade automatically. Existing copies retain their terms.
+**Changes since 2.2** · Free now reviews one rolling week. All seven commands remain. Older, future and undated records are excluded from analysis. With supplied records but none eligible, report only the window, eligible count (0), and aggregate old/future/undated-or-invalid counts, then one fixed example line: Example: Yesterday: [anonymous observation]. Never show excluded labels or contents or ask a follow-up question. The original occurrence date matters, not the date of copying. The built-in fictional demo needs no dates. This is an instruction for the assistant, not tamper-proof access control. It does not read chat history, reset weekly quotas, bill you or upgrade automatically. Existing copies retain their terms.
 
 **2.2에서 바뀐 점** · 분석 기간을 한 달에서 일주일로 줄였습니다. 명령 7개는 유지합니다. 오래된 기록과 미래 기록은 분석하지 않고 날짜가 없거나 잘못된 기록은 따로 묻지 않고 제외 건수만 표시합니다. 복사한 날짜로는 기간이 바뀌지 않습니다. 가상 예시는 날짜 없이 실행됩니다. 이 기간은 AI 지침으로 적용되며 기술적 접근 통제는 아닙니다. 주간 이용 횟수 제한은 EI에 없으며 AI 서비스 자체 한도는 별도입니다. 한도에 도달하면 분석이 중단될 수 있습니다. EI가 자동으로 결제하거나 구독을 바꾸지 않습니다.
 
@@ -66,7 +89,7 @@ While taking part in South Korea’s **모두의 창업** entrepreneurship progr
 
 [Read the skill](ei/SKILL.md) · [Review cases](EXAMPLES.md) · [한국어](#한국어) · [Terms](ei/LICENSE.md)
 
-**날짜 입력 예시** · 같은 날 발생한 일은 “아래 두 건은 모두 어제 발생했습니다”라고 한 번만 적어도 됩니다. 대화를 저장한 날짜는 사건 날짜가 아닙니다. 최근 기록이 한 건이면 그 한 건만 정리합니다. 기간 안에 해당하는 기록이 없으면 기간·해당 건수·제외 건수와 일반적인 날짜 입력 예시 한 줄만 표시합니다. 따로 묻지 않습니다. 원본을 삭제하지 않습니다.
+**날짜 입력 예시** · 같은 날 발생한 일은 “아래 두 건은 모두 어제 발생했습니다”라고 한 번만 적어도 됩니다. 대화를 저장한 날짜는 사건 날짜가 아닙니다. 최근 기록이 한 건이면 그 한 건만 정리합니다. 기간 안에 해당하는 기록이 없으면 기간·해당 건수(0)·이전/미래/날짜 없음 또는 오류의 제외 건수를 집계한 뒤 한 줄만 덧붙입니다. 입력 예시: 어제: [익명 관찰 기록]. 제외된 원문·라벨은 보여 주지 않으며 따로 묻지 않습니다. 원본을 삭제하지 않습니다.
 
 ### 직접 해 보기
 
@@ -90,7 +113,7 @@ Use a made-up example first. Replace names with roles, exact dates with relative
 
 ## Try it
 
-In an assistant that supports skills, load the [ei directory](ei/) and type **/EI demo**. The demo uses two fictional sprints. Or use this example after loading the skill.
+Load the [ei directory](ei/) using the assistant-specific setup above. Choose its documented invocation: Claude Code **/ei demo**, Codex **$ei demo**, Kimi Code **/skill:ei demo**, or the supported command/menu on other hosts. In a plain-text chat that has the full instructions, ask **EI 예시** or **EI demo**. The demo uses two fictional sprints. Or use this example after loading the skill.
 
 > /EI  
 > Goal: reduce review delays without shifting work to QA.  
