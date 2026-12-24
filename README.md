@@ -14,7 +14,7 @@ Write down what happened in the last seven days. EI recovers the ideas you passe
 | **Codex** | `ei` 폴더를 `~/.agents/skills/`에 복사 | `$ei demo` |
 | **Gemini CLI · Cursor · GitHub Copilot CLI · Grok Build** | `ei` 폴더를 `~/.agents/skills/`에 복사 | `ei 스킬로 EI 예시 보여줘` |
 
-`ei` 폴더는 [ei.zip](https://github.com/shinchuljin77/every-idea-retrospectives/raw/main/download/ei.zip)을 풀면 나옵니다. `skills` 폴더가 없으면 먼저 만드세요. 폴더 없이 복사하면 파일이 엉뚱한 곳에 들어갈 수 있습니다. 복사한 뒤 최종 경로가 `skills/ei/SKILL.md`인지 확인하고 **새 대화**를 여세요. 다르면 `skills` 안에 `ei` 폴더를 만들어 파일 3개를 옮기세요. Windows에서 `~`는 내 사용자 폴더(`%USERPROFILE%`)입니다. 이미 `ei`라는 스킬이 있으면 덮어쓰지 말고 먼저 다른 곳으로 옮기세요.
+`ei` 폴더는 [ei.zip](https://github.com/shinchuljin77/every-idea-retrospectives/raw/main/download/ei.zip)을 풀면 나옵니다. `skills` 폴더가 없으면 먼저 만드세요. 폴더 없이 복사하면 파일이 엉뚱한 곳에 들어갈 수 있습니다. 복사한 뒤 최종 경로가 `skills/ei/SKILL.md`인지 확인하세요. 다르면 `skills` 안에 `ei` 폴더를 만들어 파일 3개를 옮기세요. 그다음 **새 대화**를 여세요. Windows에서 `~`는 내 사용자 폴더입니다. 파일 탐색기 주소창에 `%USERPROFILE%`를 입력하면 열립니다. 이미 `ei`라는 스킬이 있으면 덮어쓰지 말고 먼저 다른 곳으로 옮기세요.
 
 어느 방법이든 잘 안 되면 첫 줄의 채팅용 지침을 쓰세요. 스킬 기능이 없는 AI에서도 쓸 수 있습니다.
 
@@ -40,7 +40,7 @@ Write down what happened in the last seven days. EI recovers the ideas you passe
 | **Codex** | Copy the `ei` folder into `~/.agents/skills/` | `$ei demo` |
 | **Gemini CLI, Cursor, GitHub Copilot CLI, Grok Build** | Copy the `ei` folder into `~/.agents/skills/` | `Use the ei skill to show the EI demo` |
 
-Extract [ei.zip](https://github.com/shinchuljin77/every-idea-retrospectives/raw/main/download/ei.zip) to get the `ei` folder. Create the `skills` folder first if it does not exist, or the files can land in the wrong place. The final path must end in `skills/ei/SKILL.md`. Start a **new session**. If it does not, create an `ei` folder inside `skills` and move the three files there. On Windows `~` is your user folder (`%USERPROFILE%`). If a skill named `ei` already exists, move it elsewhere first instead of overwriting it.
+Extract [ei.zip](https://github.com/shinchuljin77/every-idea-retrospectives/raw/main/download/ei.zip) to get the `ei` folder. Create the `skills` folder first if it does not exist, or the files can land in the wrong place. The final path must end in `skills/ei/SKILL.md`. If the path is different, create an `ei` folder inside `skills` and move the three files there. Then start a **new session**. On Windows `~` is your user folder. Type `%USERPROFILE%` in the File Explorer address bar to open it. If a skill named `ei` already exists, move it elsewhere first instead of overwriting it.
 
 **Claude app upload.** Turn on **Code execution and file creation** (or **Create and edit files**) under **Settings → Capabilities**. Then use **Plugins → Add → Upload plugin**, or **Customize → Skills → + → Create skill → Upload a skill** if your sidebar shows Customize. Work accounts may need an owner to allow skills. Uploading from the phone app is unconfirmed. ChatGPT skill uploads depend on your plan and app, so the chat prompt is the safer start there.
 
@@ -108,7 +108,7 @@ In an assistant that supports skills, load the [ei directory](ei/) and type **/E
 
 Possible first idea: add a test-account readiness check before review handoff. This is a proposal only. Two incidents suggest an access bottleneck. The build cache result is unrelated. Keep adoption on hold. Measure how long access takes. If your team proposes requesting accounts at planning time, provide that change explicitly. Then compare similar tasks and check whether QA spends more time on setup.
 
-The same commands work in the chat prompt. There you can type `kit 1`, `field-check` or `revive` without a prefix. 채팅용 지침에서는 `실험 1`, `현장점검`, `재검토`라고만 적어도 됩니다.
+The same commands work in the chat prompt. There you can type `kit 1`, `field-check` or `revive` without a prefix. 채팅용 지침에서는 `실험 1`, `현장점검`, `재검토`라고만 적어도 됩니다. 끊긴 답은 `계속`이라고 적으세요.
 
 | Request | What you get |
 | --- | --- |

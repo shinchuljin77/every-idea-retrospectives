@@ -31,7 +31,7 @@ Sensitive input stops even a demo. Use fictional data only.
 - “어제 열쇠를 찾느라 10분 늦었어. 오늘은 장보기 목록을 집에 두고 왔어.” 제목 바로 아래에 기호 설명이 한 번 나온다. 같은 대화의 다음 답에는 반복하지 않는다.
 - “I lost time looking for my keys.” No date. Expect the counts line and the fixed dated example in English, with nothing else.
 
-- “12월 22일에 열쇠를 잃어버렸어.” 2026-12-24에 적었다면 기간 안의 기록 1건이다. “지난주에 잃어버렸어”는 하루로 정할 수 없어 날짜 없음으로 센다.
+- “12월 22일에 열쇠를 잃어버렸어.” 2026-12-24에 적었다면 기간 안의 기록 1건이다. “12월 26일 예약이 겹쳐”는 미래 1건으로 제외한다. “지난주에 잃어버렸어”는 하루로 정할 수 없어 날짜 없음으로 센다.
 - “어제 열쇠를 찾느라 늦었어. 병원 예약도 놓쳤어.” 두 번째 일은 날짜가 없어 제외 1건으로만 센다. 무엇을 제외했는지 옮기지 않는다.
 
 ## Calendar checks · 날짜 경계
