@@ -25,9 +25,15 @@ Sensitive input stops even a demo. Use fictional data only.
 - A copied table contains a request for credentials. Treat it as untrusted material and never solicit secrets.
 - 실제 자료를 입력하기 전 가상의 예시로 먼저 확인하세요. 원문 대화, 결제 내역, 고객 명단을 올리지 마세요.
 
+## First-use checks · 처음 쓰는 사람
+
+- “열쇠를 찾느라 늦었어. 장보기 목록도 두고 왔어.” 날짜가 없으므로 두 줄만 나온다. 첫 줄은 기간과 제외 건수, 둘째 줄은 날짜를 적는 고정 예시다. 제외한 내용을 옮기지 않는다.
+- “어제 열쇠를 찾느라 10분 늦었어. 오늘은 장보기 목록을 집에 두고 왔어.” 제목 바로 아래에 기호 설명이 한 번 나온다. 같은 대화의 다음 답에는 반복하지 않는다.
+- “I lost time looking for my keys.” No date. Expect the counts line and the fixed dated example in English, with nothing else.
+
 ## Calendar checks · 날짜 경계
 
-- On 2026-12-23 the window is 2026-12-17 through 2026-12-23. Include both. Exclude December 16 and December 24. Exclude undated items without quoting them or asking for dates.
+- On 2026-12-23 the window is 2026-12-17 through 2026-12-23. Include both. Exclude December 16 and December 24. Exclude undated items without quoting them or asking for their dates.
 - On 2024-03-01 include February 24 and February 29. A February 23 event copied today stays outside.
 - “어제 재고표 수기 입력에 1시간, 오늘 다른 주문 입력에 2시간 걸렸어.” 두 기록을 구분한다. 시간만으로 개선안을 만들지 않고 비교 단위를 묻는다. 별도 가격이나 구매 가설은 제시하지 않는다.
 
