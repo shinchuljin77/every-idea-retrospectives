@@ -36,3 +36,21 @@ Sensitive input stops even a demo. Use fictional data only.
 /ei · A 사흘 전 종이 목록 찾기가 어려워 가나다순 색인을 생각했다. B 어제는 같은 목록에 색깔 탭을 생각했다. C 오늘 A를 다시 언급했다. D 오늘 다른 작업이 불편했지만 이유는 아직 모른다.
 
 색인(A·C)과 탭(B)을 별개로 표시한다. 목록 찾기의 불편은 한 항목에 연결하고 D도 보류로 남긴다. C를 새 사건으로 세지 않는다.
+
+## Zero eligible records · 해당 기록 0건
+
+These are fictional acceptance cases. Assume the session's local date is 2026-12-24; both endpoints of 2026-12-18 through 2026-12-24 are included.
+
+- English input: /ei — OLD: 2026-12-17, a fictional observation. FUTURE: 2026-12-25, another observation. NO-DATE: an undated thought.
+  Expected two lines only:
+  ```text
+  Window: 2026-12-18 to 2026-12-24 | Eligible: 0 | Old: 1 | Future: 1 | Undated/invalid: 1
+  Example: Yesterday: [anonymous observation].
+  ```
+- 한국어 입력: /ei — A: 2026-12-17, 가상 기록. B: 2026-12-25, 가상 기록. C: 날짜 없는 가상 기록.
+  기대 결과 (두 줄만):
+  ```text
+  기간: 2026-12-18~2026-12-24 | 해당: 0 | 이전: 1 | 미래: 1 | 날짜 없음/오류: 1
+  입력 예시: 어제: [익명 관찰 기록].
+  ```
+- Neither outcome may reveal excluded labels or content or ask a follow-up. Sensitive material triggers the privacy stop instead, even when all dates are excluded. The example is fixed and generic, not a recovered idea. Repeat the check for summary, revive and kit; no evidence means no findings, trial or handoff.
