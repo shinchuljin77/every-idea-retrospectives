@@ -4,6 +4,14 @@
 
 Type `/ei`. EI asks first, then looks through your last 14 days of chats and shows up to three ideas you passed over and one to try first. Where the AI cannot search past chats, it works from notes you type. Free, instructions only. To compare two sprints, use `/ei sprint` with dated notes from the last 28 days.
 
+## EI의 철학 · The idea behind EI
+
+AI가 내 대신 생각하는 것보다, 내가 이미 품고 있었지만 놓친 생각을 함께 발견하는 것이 더 중요하다고 생각합니다. 일상 속 고민과 스쳐 지나간 아이디어를 다시 살펴보면, 그것이 내 경험에서 나온 생각이기에 더 깊이 공감하고 해결 방법도 고민하게 됩니다.
+
+EI는 그런 생각을 찾아 연결하고, 질문과 작은 실험을 통해 더 발전시킬 수 있도록 돕습니다. 사람은 자신의 판단과 사고력을 키우고, AI는 사람이 제공한 맥락과 피드백을 바탕으로 더 적절한 도움을 줄 수 있습니다. 서로 생각을 주고받으며 발전하는 것이 EI의 목표입니다. 최종 판단과 선택은 사람에게 있습니다.
+
+We believe AI is most helpful when it helps people rediscover their own overlooked thoughts, rather than thinking on their behalf. Ideas rooted in personal experience are easier to relate to, reflect on, and develop. EI helps uncover and connect those ideas through questions and small experiments. People strengthen their own judgment, while AI can offer more relevant assistance from the context and feedback they choose to share. The goal is to develop ideas together, with people retaining the final say.
+
 ## 3분 설치 · 쓰는 AI를 고르세요
 
 | 쓰는 AI | 설치 | 첫 실행 |
