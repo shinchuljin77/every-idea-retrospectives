@@ -22,10 +22,10 @@ Type `/ei`. EI asks first, then looks through your last 14 days of chats and sho
 
 > 어제 열쇠를 찾느라 10분 늦었어. 오늘은 장보기 목록을 집에 두고 왔어.
 
-**스프린트 두 번을 비교하려면** `/ei sprint`(채팅용 지침은 `스프린트 비교`)를 친 뒤 최근 28일 안의 메모를 스프린트별로 날짜와 함께 적으세요. 지난 대화 검색은 14일까지만이라 그 전 메모는 직접 적어야 합니다.
+**스프린트 두 번을 비교하려면** `/ei sprint`(Codex는 `$ei sprint`, 채팅용 지침은 `스프린트 비교`)를 친 뒤 최근 28일 안의 메모를 스프린트별로 날짜와 함께 적으세요. 지난 대화 검색은 14일까지만이라 그 전 메모는 직접 적어야 합니다.
 
-> 지난 스프린트 12월 3일: 테스트 서버를 기다리느라 하루 늦었어.<br>
-> 이번 스프린트 12월 17일: 또 테스트 서버를 반나절 기다렸어.
+> 지난 스프린트 20일 전: 테스트 서버를 기다리느라 하루 늦었어.<br>
+> 이번 스프린트 6일 전: 또 테스트 서버를 반나절 기다렸어.
 
 ### Claude 앱에 올리기
 
@@ -65,7 +65,7 @@ Extract [ei.zip](https://github.com/shinchuljin77/every-idea-retrospectives/raw/
 
 **이어하기** · 회고나 실험 계획이 끝날 때 큰 단락별로 요약을 한 번 표시합니다. 필요하면 직접 복사하세요. 파일에 자동 저장되지 않습니다.
 
-**New in 2.9 · 2.9에서 바뀐 점** · The window is now 14 days instead of seven, for typed notes and for past-chat search. 기본 기간을 7일에서 14일로 늘렸습니다(직접 적은 메모와 지난 대화 검색 모두). `/ei sprint` compares two sprints from dated notes of the last 28 days, so two two-week sprints that end within the last 28 days fit. It shows what repeated, what improved and what is new, then one thing to try next sprint. Past-chat search covers 14 days. `/ei sprint`(EI 스프린트 비교)로 최근 28일 안의 스프린트 두 번을 비교합니다. 반복된 것, 나아진 것, 새로 생긴 것과 다음 스프린트에 해볼 것 하나를 알려 줍니다. 지난 대화 검색은 14일까지입니다.
+**New in 2.9 · 2.9에서 바뀐 점** · The window is now 14 days instead of seven, for typed notes and for past-chat search. 기본 기간을 7일에서 14일로 늘렸습니다(직접 적은 메모와 지난 대화 검색 모두). `/ei sprint` compares two sprints from dated notes of the last 28 days, so two back-to-back two-week sprints fit when the later one ends today. It shows what repeated, what improved and what is new, then one thing to try next sprint. Past-chat search covers 14 days. `/ei sprint`(EI 스프린트 비교)로 최근 28일 안의 스프린트 두 번을 비교합니다. 반복된 것, 나아진 것, 새로 생긴 것과 다음 스프린트에 해볼 것 하나를 알려 줍니다. 지난 대화 검색은 14일까지입니다.
 
 **New in 2.8 · 2.8에서 바뀐 점** · `/ei` alone now offers to search your recent chats, and the first reply is cut to three ideas and one next step. `/ei`만 쳐도 지난 대화를 찾을지 묻고, 첫 답을 아이디어 3개와 할 일 하나로 줄였습니다.
 
@@ -146,7 +146,7 @@ No scripts, dependencies or accounts beyond your chosen assistant are required. 
 
 **EI 무료판**은 무료로 사용하고 자신이 쓸 사본을 수정할 수 있습니다. 유료판 EI Pro는 별도로 출시할 계획이며 자동 전환이나 자동 청구는 없습니다. 기존 사본에는 당시의 조건이 유지됩니다. [무료판 사용 조건](ei/LICENSE.md)을 확인하세요.
 
-This is the maintainer's public retrospective edition of Every Idea 2.9.0. It uses supplied notes (28 days when comparing two sprints) and, after you agree, the assistant's own past-chat search for the last 14 days. It omits history import tools, scoring automation and prototype execution. It does not claim validated business outcomes. Free to use and modify locally under the [custom terms](ei/LICENSE.md). Separate redistribution or sale requires permission. [Origin and changes](ei/NOTICE.md).
+This is the maintainer's public retrospective edition of Every Idea 2.9.0. It uses supplied notes from the last 14 days (28 days when comparing two sprints) and, after you agree, the assistant's own past-chat search for the last 14 days. It omits history import tools, scoring automation and prototype execution. It does not claim validated business outcomes. Free to use and modify locally under the [custom terms](ei/LICENSE.md). Separate redistribution or sale requires permission. [Origin and changes](ei/NOTICE.md).
 
 ## Verify EI Free · 공식 배포본 확인
 
