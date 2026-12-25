@@ -47,12 +47,14 @@ Sensitive input stops even a demo. Use fictional data only.
 
 - `/ei sprint` with no notes: one request for notes from two sprints within the last 28 days, with dates and without names.
 - On 2026-12-25 the sprint window is 2026-11-28 through 2026-12-25. A note dated December 3 counts. A note dated November 27 is excluded as old.
-- 2026-12-25에 “지난 스프린트 12월 3일: 테스트 서버를 기다리느라 하루 늦었어. 이번 스프린트 12월 17일: 또 테스트 서버를 반나절 기다렸어.” 두 스프린트에 같은 결과가 나와 반복으로 센다. 두 메모 모두 기다린 이유가 없어 원인은 미확인이다. 다음 스프린트에 해볼 것 하나와 확인 방법, 그만둘 때가 나온다.
+- 2026-12-25에 “지난 스프린트 12월 3일: 테스트 서버를 기다리느라 하루 늦었어. 이번 스프린트 12월 17일: 또 테스트 서버를 반나절 기다렸어. 스프린트 시작 때 미리 예약하면 어떨까?” 두 스프린트에 같은 결과가 나와 반복으로 센다. 두 메모 모두 기다린 이유가 없어 원인은 미확인이다. 다음 스프린트에 해볼 것은 ‘스프린트 시작 때 테스트 서버 미리 예약하기’(내 생각)와 확인 방법, 그만둘 때다. 메모에 바꿀 방법이 없으면 무엇이 부족한지 적는다.
 - A note with no sprint label and a date between the two sprints: EI asks once which sprint it belongs to. It never guesses from line order.
 - After `/ei sprint` the user asks to search past chats: only the last 14 days are searched. EI says so in one sentence and asks for older sprint notes as typed notes. `/ei sprint` never shows the 1/2/3 search question.
 - Notes from only one sprint: EI says so in one sentence and asks for dated notes from the other sprint. It does not compare.
 - Notes with “Sprint 1 / Sprint 2” headings typed after plain `/ei`, without asking for a comparison: the normal 14-day review applies.
 - Three sprints pasted: EI asks which two to compare.
+- “지난 스프린트 화요일: …”처럼 요일만 있으면 2주 안에 같은 요일이 두 번이라 날짜 없음으로 센다.
+- After a sprint comparison, notes unrelated to the two sprints (for example “어제 열쇠를 찾느라 늦었어”) end sprint comparison and get the normal 14-day review, even right after EI's question.
 - `/ei sprint`, then notes typed in reply to its request: the notes stay in sprint comparison and use 28 days.
 - After a sprint comparison, `kit 1`: a measurement card for the Try next sprint change (I1), unless the team says it adopts the change. `more on 1` explains sprint point S1.
 - `/ei sprint` with every note older than 28 days or undated: two lines only, the window with counts and the fixed sprint example.
