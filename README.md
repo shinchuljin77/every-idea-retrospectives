@@ -1,8 +1,8 @@
 # Every Idea · 대화 속에서 놓친 아이디어 찾기
 
-`/ei`를 치면 물어본 뒤 최근 7일 대화를 찾아, 놓친 아이디어 최대 3개와 먼저 해볼 것 하나를 알려 줍니다. 대화 검색이 없는 AI에서는 직접 적은 메모로 합니다. 무료이며 문서만으로 동작합니다.
+`/ei`를 치면 물어본 뒤 최근 7일 대화를 찾아, 놓친 아이디어 최대 3개와 먼저 해볼 것 하나를 알려 줍니다. 대화 검색이 없는 AI에서는 직접 적은 메모로 합니다. 무료이며 문서만으로 동작합니다. 스프린트 두 번을 비교할 때는 `/ei sprint`로 최근 28일 메모까지 씁니다.
 
-Type `/ei`. EI asks first, then looks through your last seven days of chats and shows up to three ideas you passed over and one to try first. Where the AI cannot search past chats, it works from notes you type. Free, instructions only.
+Type `/ei`. EI asks first, then looks through your last seven days of chats and shows up to three ideas you passed over and one to try first. Where the AI cannot search past chats, it works from notes you type. Free, instructions only. To compare two sprints, use `/ei sprint` with dated notes from the last 28 days.
 
 ## 3분 설치 · 쓰는 AI를 고르세요
 
@@ -50,7 +50,7 @@ Extract [ei.zip](https://github.com/shinchuljin77/every-idea-retrospectives/raw/
 
 ## About · 소개
 
-**EI Free 2.8.0** · Type `/ei` to search recent chats after you agree, or add dated, anonymous notes from the last seven days, including today. Recover passing thoughts and connect ideas across conversations, even when nothing went wrong. The first reply is short. Type `more` to see every distinct idea and its check, then what happened and which idea to try first. A star highlights a promising difference within your notes only. Ask for details by ID.
+**EI Free 2.9.0** · Type `/ei` to search recent chats after you agree, or add dated, anonymous notes from the last seven days, including today. To compare two sprints, type `/ei sprint` and paste dated notes from the last 28 days. Recover passing thoughts and connect ideas across conversations, even when nothing went wrong. The first reply is short. Type `more` to see every distinct idea and its check, then what happened and which idea to try first. A star highlights a promising difference within your notes only. Ask for details by ID.
 
 **무심코 한 말에서 아이디어를 다시 찾습니다.** · `/ei`를 치고 지난 대화를 찾게 하거나, 오늘까지 7일 동안 있었던 일을 날짜와 함께 익명으로 적어 주세요. 첫 답은 짧고, ‘더 보기’라고 하면 전체 목록이 나옵니다. 전체 목록에서는 각 아이디어에 비교 조건, 확인할 변화, 성공과 중단 기준을 붙입니다. 회고에서 반복 횟수와 실제 영향을 살펴 먼저 시험할 후보와 이유를 알려 줍니다.
 
@@ -59,6 +59,8 @@ Extract [ei.zip](https://github.com/shinchuljin77/every-idea-retrospectives/raw/
 **Chat handoff** · Copy the short recap after a full review or experiment plan to resume later. No automatic file saving.
 
 **이어하기** · 회고나 실험 계획이 끝날 때 큰 단락별로 요약을 한 번 표시합니다. 필요하면 직접 복사하세요. 파일에 자동 저장되지 않습니다.
+
+**New in 2.9 · 2.9에서 바뀐 점** · `/ei sprint` compares two sprints from dated notes of the last 28 days, so two typical two-week sprints fit. It shows what repeated, what improved and what is new, then one thing to try next sprint. Past-chat search still covers seven days only. `/ei sprint`(EI 스프린트 비교)로 최근 28일 안의 스프린트 두 번을 비교합니다. 반복된 것, 나아진 것, 새로 생긴 것과 다음 스프린트에 해볼 것 하나를 알려 줍니다. 지난 대화 검색은 그대로 7일입니다.
 
 **New in 2.8 · 2.8에서 바뀐 점** · `/ei` alone now offers to search your last seven days of chats, and the first reply is cut to three ideas and one next step. `/ei`만 쳐도 지난 대화를 찾을지 묻고, 첫 답을 아이디어 3개와 할 일 하나로 줄였습니다.
 
@@ -138,7 +140,7 @@ No scripts, dependencies or accounts beyond your chosen assistant are required. 
 
 **EI 무료판**은 무료로 사용하고 자신이 쓸 사본을 수정할 수 있습니다. 유료판 EI Pro는 별도로 출시할 계획이며 자동 전환이나 자동 청구는 없습니다. 기존 사본에는 당시의 조건이 유지됩니다. [무료판 사용 조건](ei/LICENSE.md)을 확인하세요.
 
-This is the maintainer's public retrospective edition of Every Idea 2.8.0. It uses supplied notes and, after you agree, the assistant's own past-chat search for the last seven days. It omits history import tools, scoring automation and prototype execution. It does not claim validated business outcomes. Free to use and modify locally under the [custom terms](ei/LICENSE.md). Separate redistribution or sale requires permission. [Origin and changes](ei/NOTICE.md).
+This is the maintainer's public retrospective edition of Every Idea 2.9.0. It uses supplied notes (28 days when comparing two sprints) and, after you agree, the assistant's own past-chat search for the last seven days. It omits history import tools, scoring automation and prototype execution. It does not claim validated business outcomes. Free to use and modify locally under the [custom terms](ei/LICENSE.md). Separate redistribution or sale requires permission. [Origin and changes](ei/NOTICE.md).
 
 ## Verify EI Free · 공식 배포본 확인
 
