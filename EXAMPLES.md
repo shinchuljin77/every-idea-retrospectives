@@ -47,9 +47,11 @@ Sensitive input stops even a demo. Use fictional data only.
 
 - `/ei sprint` with no notes: one request for notes from two sprints within the last 28 days, with dates and without names.
 - On 2026-12-25 the sprint window is 2026-11-28 through 2026-12-25. A note dated December 3 counts. A note dated November 27 is excluded as old.
-- “지난 스프린트 12월 3일: 테스트 서버를 기다리느라 하루 늦었어. 이번 스프린트 12월 17일: 또 반나절 기다렸어.” 두 스프린트에 모두 나와 반복으로 센다. 다음 스프린트에 해볼 것 하나와 확인 방법, 그만둘 때가 나온다.
+- “지난 스프린트 12월 3일: 테스트 서버를 기다리느라 하루 늦었어. 이번 스프린트 12월 17일: 또 테스트 서버를 반나절 기다렸어.” 두 스프린트에 모두 같은 일이 나와 반복으로 센다. 다음 스프린트에 해볼 것 하나와 확인 방법, 그만둘 때가 나온다.
 - A note with no sprint label and a date between the two sprints: EI asks once which sprint it belongs to. It never guesses from line order.
-- “1” after `/ei sprint` when past chats can be searched: chats are still searched for 14 days only. Older sprint notes must be typed.
+- After `/ei sprint` the user asks to search past chats: only the last 14 days are searched. EI says so in one sentence and asks for older sprint notes as typed notes. `/ei sprint` never shows the 1/2/3 search question.
+- Notes from only one sprint: EI says so in one sentence and asks for dated notes from the other sprint. It does not compare.
+- Notes with “Sprint 1 / Sprint 2” headings typed after plain `/ei`, without asking for a comparison: the normal 14-day review applies.
 - Three sprints pasted: EI asks which two to compare.
 
 ## Calendar checks · 날짜 경계

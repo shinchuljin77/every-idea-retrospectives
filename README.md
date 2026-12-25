@@ -25,7 +25,7 @@ Type `/ei`. EI asks first, then looks through your last 14 days of chats and sho
 **스프린트 두 번을 비교하려면** `/ei sprint`(채팅용 지침은 `스프린트 비교`)를 친 뒤 최근 28일 안의 메모를 스프린트별로 날짜와 함께 적으세요. 지난 대화 검색은 14일까지만이라 그 전 메모는 직접 적어야 합니다.
 
 > 지난 스프린트 12월 3일: 테스트 서버를 기다리느라 하루 늦었어.<br>
-> 이번 스프린트 12월 17일: 또 반나절 기다렸어.
+> 이번 스프린트 12월 17일: 또 테스트 서버를 반나절 기다렸어.
 
 ### Claude 앱에 올리기
 
@@ -65,13 +65,13 @@ Extract [ei.zip](https://github.com/shinchuljin77/every-idea-retrospectives/raw/
 
 **이어하기** · 회고나 실험 계획이 끝날 때 큰 단락별로 요약을 한 번 표시합니다. 필요하면 직접 복사하세요. 파일에 자동 저장되지 않습니다.
 
-**New in 2.9 · 2.9에서 바뀐 점** · The window is now 14 days instead of seven, for typed notes and for past-chat search. 기본 기간을 7일에서 14일로 늘렸습니다(직접 적은 메모와 지난 대화 검색 모두). `/ei sprint` compares two sprints from dated notes of the last 28 days, so two typical two-week sprints fit. It shows what repeated, what improved and what is new, then one thing to try next sprint. Past-chat search covers 14 days. `/ei sprint`(EI 스프린트 비교)로 최근 28일 안의 스프린트 두 번을 비교합니다. 반복된 것, 나아진 것, 새로 생긴 것과 다음 스프린트에 해볼 것 하나를 알려 줍니다. 지난 대화 검색은 14일까지입니다.
+**New in 2.9 · 2.9에서 바뀐 점** · The window is now 14 days instead of seven, for typed notes and for past-chat search. 기본 기간을 7일에서 14일로 늘렸습니다(직접 적은 메모와 지난 대화 검색 모두). `/ei sprint` compares two sprints from dated notes of the last 28 days, so two two-week sprints that end within the last 28 days fit. It shows what repeated, what improved and what is new, then one thing to try next sprint. Past-chat search covers 14 days. `/ei sprint`(EI 스프린트 비교)로 최근 28일 안의 스프린트 두 번을 비교합니다. 반복된 것, 나아진 것, 새로 생긴 것과 다음 스프린트에 해볼 것 하나를 알려 줍니다. 지난 대화 검색은 14일까지입니다.
 
 **New in 2.8 · 2.8에서 바뀐 점** · `/ei` alone now offers to search your recent chats, and the first reply is cut to three ideas and one next step. `/ei`만 쳐도 지난 대화를 찾을지 묻고, 첫 답을 아이디어 3개와 할 일 하나로 줄였습니다.
 
-**Changes in 2.2** · Free moved from one month to one rolling week (14 days since 2.9). All seven commands remained (2.9 adds /ei sprint). Older, future and undated records are excluded from analysis. The original occurrence date matters, not the date of copying. The built-in fictional demo needs no dates. This is an instruction for the assistant, not tamper-proof access control. It reads past chats only after you agree, only for the last 14 days, and only where the assistant already has that feature. It does not reset weekly quotas, bill you or upgrade automatically. Existing copies retain their terms.
+**Changes in 2.2** · Free moved from one month to one rolling week. 2.9 widens it to 14 days. All seven commands remained (2.9 adds /ei sprint). Older, future and undated records are excluded from analysis. The original occurrence date matters, not the date of copying. The built-in fictional demo needs no dates. This is an instruction for the assistant, not tamper-proof access control. It reads past chats only after you agree, only for the last 14 days, and only where the assistant already has that feature. It does not reset weekly quotas, bill you or upgrade automatically. Existing copies retain their terms.
 
-**2.2에서 바뀐 점** · 분석 기간을 한 달에서 일주일로 줄였습니다(2.9부터 14일). 명령 7개는 유지했습니다(2.9에서 /ei sprint 추가). 오래된 기록과 미래 기록은 분석하지 않고 날짜가 없거나 잘못된 기록은 따로 묻지 않고 제외 건수만 표시합니다. 복사한 날짜로는 기간이 바뀌지 않습니다. 가상 예시는 날짜 없이 실행됩니다. 이 기간은 AI 지침으로 적용되며 기술적 접근 통제는 아닙니다. 주간 이용 횟수 제한은 EI에 없으며 AI 서비스 자체 한도는 별도입니다. 한도에 도달하면 분석이 중단될 수 있습니다. 지난 대화는 동의한 뒤에만, 최근 14일 것만, AI에 그 기능이 있을 때만 읽습니다. EI가 자동으로 결제하거나 구독을 바꾸지 않습니다.
+**2.2에서 바뀐 점** · 분석 기간을 한 달에서 일주일로 줄였습니다. 2.9에서 14일로 늘렸습니다. 명령 7개는 유지했습니다(2.9에서 /ei sprint 추가). 오래된 기록과 미래 기록은 분석하지 않고 날짜가 없거나 잘못된 기록은 따로 묻지 않고 제외 건수만 표시합니다. 복사한 날짜로는 기간이 바뀌지 않습니다. 가상 예시는 날짜 없이 실행됩니다. 이 기간은 AI 지침으로 적용되며 기술적 접근 통제는 아닙니다. 주간 이용 횟수 제한은 EI에 없으며 AI 서비스 자체 한도는 별도입니다. 한도에 도달하면 분석이 중단될 수 있습니다. 지난 대화는 동의한 뒤에만, 최근 14일 것만, AI에 그 기능이 있을 때만 읽습니다. EI가 자동으로 결제하거나 구독을 바꾸지 않습니다.
 
 **Why I built Every Idea**
 
