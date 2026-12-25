@@ -22,6 +22,11 @@ Type `/ei`. EI asks first, then looks through your last seven days of chats and 
 
 > 어제 열쇠를 찾느라 10분 늦었어. 오늘은 장보기 목록을 집에 두고 왔어.
 
+**스프린트 두 번을 비교하려면** `/ei sprint`(채팅용 지침은 `스프린트 비교`)를 친 뒤 최근 28일 안의 메모를 스프린트별로 날짜와 함께 적으세요. 지난 대화 검색은 7일까지만이라 그 전 메모는 직접 적어야 합니다.
+
+> 지난 스프린트 12월 3일: 테스트 서버를 기다리느라 하루 늦었어.<br>
+> 이번 스프린트 12월 17일: 또 반나절 기다렸어.
+
 ### Claude 앱에 올리기
 
 1. **Settings → Capabilities**에서 **Code execution and file creation**을 켭니다. 새 화면에서는 **Create and edit files**로 표시됩니다.
@@ -114,7 +119,7 @@ In an assistant that supports skills, load the [ei directory](ei/) and type **/E
 
 Possible first idea: add a test-account readiness check before review handoff. This is a proposal only. Two incidents suggest an access bottleneck. The build cache result is unrelated. Keep adoption on hold. Measure how long access takes. If your team proposes requesting accounts at planning time, provide that change explicitly. Then compare similar tasks and check whether QA spends more time on setup.
 
-The same commands work in the chat prompt. There you can type `kit 1`, `field-check` or `revive` without a prefix. 채팅용 지침에서는 `실험 1`, `현장점검`, `재검토`라고만 적어도 됩니다. 끊긴 답은 `계속`이라고 적으세요.
+The same commands work in the chat prompt. There you can type `sprint`, `kit 1`, `field-check` or `revive` without a prefix. 채팅용 지침에서는 `스프린트 비교`, `실험 1`, `현장점검`, `재검토`라고만 적어도 됩니다. 끊긴 답은 `계속`이라고 적으세요.
 
 | Request | What you get |
 | --- | --- |
