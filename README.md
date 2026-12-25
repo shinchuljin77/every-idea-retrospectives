@@ -65,7 +65,7 @@ Extract [ei.zip](https://github.com/shinchuljin77/every-idea-retrospectives/raw/
 
 **이어하기** · 회고나 실험 계획이 끝날 때 큰 단락별로 요약을 한 번 표시합니다. 필요하면 직접 복사하세요. 파일에 자동 저장되지 않습니다.
 
-**New in 2.9 · 2.9에서 바뀐 점** · The window is now 14 days instead of seven, for typed notes and for past-chat search. 기본 기간을 7일에서 14일로 늘렸습니다(직접 적은 메모와 지난 대화 검색 모두). `/ei sprint` compares two sprints from dated notes of the last 28 days, so two back-to-back two-week sprints fit when the later one ends today. It shows what repeated, what improved and what is new, then one thing to try next sprint. Past-chat search covers 14 days. `/ei sprint`(EI 스프린트 비교)로 최근 28일 안의 스프린트 두 번을 비교합니다. 반복된 것, 나아진 것, 새로 생긴 것과 다음 스프린트에 해볼 것 하나를 알려 줍니다. 지난 대화 검색은 14일까지입니다.
+**New in 2.9 · 2.9에서 바뀐 점** · The window is now 14 days instead of seven, for typed notes and for past-chat search. 기본 기간을 7일에서 14일로 늘렸습니다(직접 적은 메모와 지난 대화 검색 모두). `/ei sprint` compares two sprints from dated notes of the last 28 days, so two back-to-back two-week sprints fit when the later one ends today. It shows what repeated, what improved or changed and what is new, then one thing to try next sprint. Past-chat search covers 14 days. `/ei sprint`(EI 스프린트 비교)로 최근 28일 안의 스프린트 두 번을 비교합니다. 반복된 것, 나아졌거나 달라진 것, 새로 생긴 것과 다음 스프린트에 해볼 것 하나를 알려 줍니다. 지난 대화 검색은 14일까지입니다.
 
 **New in 2.8 · 2.8에서 바뀐 점** · `/ei` alone now offers to search your recent chats, and the first reply is cut to three ideas and one next step. `/ei`만 쳐도 지난 대화를 찾을지 묻고, 첫 답을 아이디어 3개와 할 일 하나로 줄였습니다.
 
