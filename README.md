@@ -1,8 +1,8 @@
 # Every Idea · 대화 속에서 놓친 아이디어 찾기
 
-`/ei`를 치면 물어본 뒤 최근 7일 대화를 찾아, 놓친 아이디어 최대 3개와 먼저 해볼 것 하나를 알려 줍니다. 대화 검색이 없는 AI에서는 직접 적은 메모로 합니다. 무료이며 문서만으로 동작합니다.
+`/ei`를 치면 물어본 뒤 최근 14일 대화를 찾아, 놓친 아이디어 최대 3개와 먼저 해볼 것 하나를 알려 줍니다. 대화 검색이 없는 AI에서는 직접 적은 메모로 합니다. 무료이며 문서만으로 동작합니다. 스프린트 두 번을 비교할 때는 `/ei sprint`로 최근 28일 메모까지 씁니다.
 
-Type `/ei`. EI asks first, then looks through your last seven days of chats and shows up to three ideas you passed over and one to try first. Where the AI cannot search past chats, it works from notes you type. Free, instructions only.
+Type `/ei`. EI asks first, then looks through your last 14 days of chats and shows up to three ideas you passed over and one to try first. Where the AI cannot search past chats, it works from notes you type. Free, instructions only. To compare two sprints, use `/ei sprint` with dated notes from the last 28 days.
 
 ## 3분 설치 · 쓰는 AI를 고르세요
 
@@ -21,6 +21,11 @@ Type `/ei`. EI asks first, then looks through your last seven days of chats and 
 **예시를 봤다면** `/ei`(채팅용 지침은 붙여넣은 뒤 나오는 안내)에서 **1. 네, 찾아 주세요**를 고르세요. 이 질문은 AI가 지난 대화를 검색할 수 있을 때만 나옵니다. 앱, 요금제, 설정에 따라 다릅니다. 안 나오면 내 이야기를 **날짜와 함께** 적으세요. 날짜가 없는 일은 분석하지 않습니다.
 
 > 어제 열쇠를 찾느라 10분 늦었어. 오늘은 장보기 목록을 집에 두고 왔어.
+
+**스프린트 두 번을 비교하려면** `/ei sprint`(Claude 앱은 `EI 스프린트 비교`, Codex는 `$ei sprint`, 채팅용 지침은 `스프린트 비교`)를 친 뒤 최근 28일 안의 메모를 스프린트별로 날짜와 함께 적으세요. 요일 대신 날짜나 ‘N일 전’으로 적으세요. 지난 대화 검색은 14일까지만이라 그 전 메모는 직접 적어야 합니다.
+
+> 지난 스프린트 20일 전: 테스트 서버를 기다리느라 하루 늦었어.<br>
+> 이번 스프린트 6일 전: 또 테스트 서버를 반나절 기다렸어. 스프린트 시작 때 미리 예약하면 어떨까?
 
 ### Claude 앱에 올리기
 
@@ -50,9 +55,9 @@ Extract [ei.zip](https://github.com/shinchuljin77/every-idea-retrospectives/raw/
 
 ## About · 소개
 
-**EI Free 2.8.0** · Type `/ei` to search recent chats after you agree, or add dated, anonymous notes from the last seven days, including today. Recover passing thoughts and connect ideas across conversations, even when nothing went wrong. The first reply is short. Type `more` to see every distinct idea and its check, then what happened and which idea to try first. A star highlights a promising difference within your notes only. Ask for details by ID.
+**EI Free 2.9.0** · Type `/ei` to search recent chats after you agree, or add dated, anonymous notes from the last 14 days, including today. To compare two sprints, type `/ei sprint` and paste dated notes from the last 28 days. Recover passing thoughts and connect ideas across conversations, even when nothing went wrong. The first reply is short. Type `more` to see every distinct idea and its check, then what happened and which idea to try first. A star highlights a promising difference within your notes only. Ask for details by ID.
 
-**무심코 한 말에서 아이디어를 다시 찾습니다.** · `/ei`를 치고 지난 대화를 찾게 하거나, 오늘까지 7일 동안 있었던 일을 날짜와 함께 익명으로 적어 주세요. 첫 답은 짧고, ‘더 보기’라고 하면 전체 목록이 나옵니다. 전체 목록에서는 각 아이디어에 비교 조건, 확인할 변화, 성공과 중단 기준을 붙입니다. 회고에서 반복 횟수와 실제 영향을 살펴 먼저 시험할 후보와 이유를 알려 줍니다.
+**무심코 한 말에서 아이디어를 다시 찾습니다.** · `/ei`를 치고 지난 대화를 찾게 하거나, 오늘까지 14일 동안 있었던 일을 날짜와 함께 익명으로 적어 주세요. 첫 답은 짧고, ‘더 보기’라고 하면 전체 목록이 나옵니다. 전체 목록에서는 각 아이디어에 비교 조건, 확인할 변화, 성공과 중단 기준을 붙입니다. 회고에서 반복 횟수와 실제 영향을 살펴 먼저 시험할 후보와 이유를 알려 줍니다.
 
 불편한 일이 없어도 됩니다. 스쳐 간 제안이나 보류했던 생각을 다시 찾고, 서로 다른 대화에서 연결할 만한 단서가 있으면 새로운 활용법을 제안합니다. 내 생각과 AI의 가설은 출처를 붙여 구분합니다. 같은 제안은 근거를 모아 한 번만 보여 주고, 같은 불편의 다른 해결책은 각각 남깁니다. ★는 내 기록에서 기존 방식과 다른 점이 뚜렷한 후보입니다. 시장 독창성은 확인하지 않습니다. 긴 목록은 ‘이어하기’, 자세한 설명은 ‘2번 자세히’처럼 요청하세요.
 
@@ -60,11 +65,13 @@ Extract [ei.zip](https://github.com/shinchuljin77/every-idea-retrospectives/raw/
 
 **이어하기** · 회고나 실험 계획이 끝날 때 큰 단락별로 요약을 한 번 표시합니다. 필요하면 직접 복사하세요. 파일에 자동 저장되지 않습니다.
 
-**New in 2.8 · 2.8에서 바뀐 점** · `/ei` alone now offers to search your last seven days of chats, and the first reply is cut to three ideas and one next step. `/ei`만 쳐도 지난 대화를 찾을지 묻고, 첫 답을 아이디어 3개와 할 일 하나로 줄였습니다.
+**New in 2.9 · 2.9에서 바뀐 점** · The window is now 14 days instead of seven, for typed notes and for past-chat search. 기본 기간을 7일에서 14일로 늘렸습니다(직접 적은 메모와 지난 대화 검색 모두). `/ei sprint` compares two sprints from dated notes of the last 28 days, so two back-to-back two-week sprints fit when the later one ends today or later. It shows what repeated, what improved or changed and what is new, then one thing to try next sprint. Past-chat search covers 14 days. `/ei sprint`(EI 스프린트 비교)로 최근 28일 안의 스프린트 두 번을 비교합니다. 반복된 것, 나아졌거나 달라진 것, 새로 생긴 것과 다음 스프린트에 해볼 것 하나를 알려 줍니다. 지난 대화 검색은 14일까지입니다.
 
-**Changes since 2.2** · Free now reviews one rolling week. All seven commands remain. Older, future and undated records are excluded from analysis. The original occurrence date matters, not the date of copying. The built-in fictional demo needs no dates. This is an instruction for the assistant, not tamper-proof access control. It reads past chats only after you agree, only for the last seven days, and only where the assistant already has that feature. It does not reset weekly quotas, bill you or upgrade automatically. Existing copies retain their terms.
+**New in 2.8 · 2.8에서 바뀐 점** · `/ei` alone now offers to search your recent chats, and the first reply is cut to three ideas and one next step. `/ei`만 쳐도 지난 대화를 찾을지 묻고, 첫 답을 아이디어 3개와 할 일 하나로 줄였습니다.
 
-**2.2에서 바뀐 점** · 분석 기간을 한 달에서 일주일로 줄였습니다. 명령 7개는 유지합니다. 오래된 기록과 미래 기록은 분석하지 않고 날짜가 없거나 잘못된 기록은 따로 묻지 않고 제외 건수만 표시합니다. 복사한 날짜로는 기간이 바뀌지 않습니다. 가상 예시는 날짜 없이 실행됩니다. 이 기간은 AI 지침으로 적용되며 기술적 접근 통제는 아닙니다. 주간 이용 횟수 제한은 EI에 없으며 AI 서비스 자체 한도는 별도입니다. 한도에 도달하면 분석이 중단될 수 있습니다. 지난 대화는 동의한 뒤에만, 최근 7일 것만, AI에 그 기능이 있을 때만 읽습니다. EI가 자동으로 결제하거나 구독을 바꾸지 않습니다.
+**Changes in 2.2** · Free moved from one month to one rolling week. 2.9 widens it to 14 days. All seven commands remained (2.9 adds /ei sprint). Older, future and undated records are excluded from analysis. The original occurrence date matters, not the date of copying. The built-in fictional demo needs no dates. This is an instruction for the assistant, not tamper-proof access control. It reads past chats only after you agree, only for the last 14 days, and only where the assistant already has that feature. It does not reset weekly quotas, bill you or upgrade automatically. Existing copies retain their terms.
+
+**2.2에서 바뀐 점** · 분석 기간을 한 달에서 일주일로 줄였습니다. 2.9에서 14일로 늘렸습니다. 명령 7개는 유지했습니다(2.9에서 /ei sprint 추가). 오래된 기록과 미래 기록은 분석하지 않고 날짜가 없거나 잘못된 기록은 따로 묻지 않고 제외 건수만 표시합니다. 복사한 날짜로는 기간이 바뀌지 않습니다. 가상 예시는 날짜 없이 실행됩니다. 이 기간은 AI 지침으로 적용되며 기술적 접근 통제는 아닙니다. 주간 이용 횟수 제한은 EI에 없으며 AI 서비스 자체 한도는 별도입니다. 한도에 도달하면 분석이 중단될 수 있습니다. 지난 대화는 동의한 뒤에만, 최근 14일 것만, AI에 그 기능이 있을 때만 읽습니다. EI가 자동으로 결제하거나 구독을 바꾸지 않습니다.
 
 **Why I built Every Idea**
 
@@ -112,15 +119,16 @@ In an assistant that supports skills, load the [ei directory](ei/) and type **/E
 
 Possible first idea: add a test-account readiness check before review handoff. This is a proposal only. Two incidents suggest an access bottleneck. The build cache result is unrelated. Keep adoption on hold. Measure how long access takes. If your team proposes requesting accounts at planning time, provide that change explicitly. Then compare similar tasks and check whether QA spends more time on setup.
 
-The same commands work in the chat prompt. There you can type `kit 1`, `field-check` or `revive` without a prefix. 채팅용 지침에서는 `실험 1`, `현장점검`, `재검토`라고만 적어도 됩니다. 끊긴 답은 `계속`이라고 적으세요.
+The same commands work in the chat prompt. There you can type `sprint`, `kit 1`, `field-check` or `revive` without a prefix. 채팅용 지침에서는 `스프린트 비교`, `실험 1`, `현장점검`, `재검토`라고만 적어도 됩니다. 끊긴 답은 `계속`이라고 적으세요.
 
 | Request | What you get |
 | --- | --- |
 | /ei | Asks to search recent chats, then up to three ideas and one to try first |
+| /ei sprint · EI 스프린트 비교 | Compares two sprints from dated notes of the last 28 days, then one thing to try next sprint |
 | more · 더 보기 | Every idea, problem, check and priority |
 | /EI summary | Observations and gaps, without ranking |
 | /EI field-check | A hidden assumption and a test that could disprove it |
-| Every Idea kit 1 | A measurement card for idea 1 in the latest reply, or problem 1 if there is none, plus a trial if you supply a change |
+| Every Idea kit 1 | A measurement card for idea 1 in the latest reply, or problem 1 if there is none, plus a trial if you supply a change. After `/ei sprint`, it measures the Try next sprint change |
 | Every Idea revive | The old blocker and evidence needed to reconsider |
 | /EI help | Commands and an example |
 
@@ -138,7 +146,7 @@ No scripts, dependencies or accounts beyond your chosen assistant are required. 
 
 **EI 무료판**은 무료로 사용하고 자신이 쓸 사본을 수정할 수 있습니다. 유료판 EI Pro는 별도로 출시할 계획이며 자동 전환이나 자동 청구는 없습니다. 기존 사본에는 당시의 조건이 유지됩니다. [무료판 사용 조건](ei/LICENSE.md)을 확인하세요.
 
-This is the maintainer's public retrospective edition of Every Idea 2.8.0. It uses supplied notes and, after you agree, the assistant's own past-chat search for the last seven days. It omits history import tools, scoring automation and prototype execution. It does not claim validated business outcomes. Free to use and modify locally under the [custom terms](ei/LICENSE.md). Separate redistribution or sale requires permission. [Origin and changes](ei/NOTICE.md).
+This is the maintainer's public retrospective edition of Every Idea 2.9.0. It uses supplied notes from the last 14 days (28 days when comparing two sprints) and, after you agree, the assistant's own past-chat search for the last 14 days. It omits history import tools, scoring automation and prototype execution. It does not claim validated business outcomes. Free to use and modify locally under the [custom terms](ei/LICENSE.md). Separate redistribution or sale requires permission. [Origin and changes](ei/NOTICE.md).
 
 ## Verify EI Free · 공식 배포본 확인
 
@@ -146,7 +154,7 @@ Start at **[shinchuljin77/every-idea-retrospectives](https://github.com/shinchul
 
 **공식 주소를 먼저 확인하세요.** 주소창에서 소유자와 저장소 이름을 대조하세요. 무료판은 이 설명서를 포함한 문서 5개, 채팅용 지침 2개, `ei` 폴더를 묶은 `ei.zip`, 줄바꿈 설정 파일 `.gitattributes`로 구성됩니다. 별도 설치 프로그램, 결제, 비밀번호나 API 키를 요구하지 않습니다. 출처 문구를 복사한 사본이 공식판임을 보장하지 않습니다. 허용된 포크와 독자 개발은 존중합니다.
 
-[Fixed source for the files below · 아래 파일의 기준본](https://github.com/shinchuljin77/every-idea-retrospectives/tree/3492f866a8ee3b10667db1647f9a0056f8701e70) · [Report suspected impersonation · 사칭 의심 제보](https://github.com/shinchuljin77/every-idea-retrospectives/issues)
+[Fixed source for the files below · 아래 파일의 기준본](https://github.com/shinchuljin77/every-idea-retrospectives/tree/1cb1dde3823a517b5abb300ae3c2b737437367d9) · [Report suspected impersonation · 사칭 의심 제보](https://github.com/shinchuljin77/every-idea-retrospectives/issues)
 
 Compare the extracted files from GitHub's **Download ZIP** before editing. In PowerShell, run the following from the extracted folder. Compare against the official repository, not a checksum supplied by a third party. A match confirms file content only. These files have no separate creator signature.
 
@@ -159,10 +167,10 @@ Get-FileHash -Algorithm SHA256 -LiteralPath .\.gitattributes, .\EXAMPLES.md, .\e
 | File | SHA-256 |
 |---|---|
 | .gitattributes | 920c8b8cfbdd93e20aa7bb9b18f251bfffddb0f93ad2c843f8a691bc55d935eb |
-| EXAMPLES.md | e57d2eaec854908bd0b8acb35d35b21e6cb32cea9412fb68ba224bb355a02201 |
+| EXAMPLES.md | 18ee65ca6959b8da76c895e1f941306b7776fa27f75ddc350430d3cb7012f0d3 |
 | ei/LICENSE.md | e7f06e6fd04bb3bd88d1a5f51127c57bcf4194d871105a824ddc7f58b1c31352 |
-| ei/NOTICE.md | 5db07bf488d0736b3baa8a49f75bd25ff02f5fcdb193888a2d562f6f33d01b78 |
-| ei/SKILL.md | 6260af74b24bcfce21b449ee8ef9fee5be9a58299823f66f1cc9180e2182f7a3 |
-| chat/ei.ko.txt | 9185bb969435cda086729194cce32ea171441274981e0da31cdd46c569298165 |
-| chat/ei.en.txt | 6ff6a5f3dfaec42c716fd3733dde47d174136d4a4317d9154671b5d1d37b0dcf |
-| download/ei.zip | 4fbf210c67b192e6f4550c812756ea8653d0f4ef400e9845892ba46c13265d84 |
+| ei/NOTICE.md | 7e99dae82eb7d5121d76abab0cefaa1c2b6c88b8309623088bfdea4803307d91 |
+| ei/SKILL.md | 652177ba7f3cb944d3377fd6ab5d31492c23a4a99ea4968ef4a77acb517a9581 |
+| chat/ei.ko.txt | e376363a7c8fcb5240bf92c3a648277d34362b912e90b27a3a5fd4643e7714c5 |
+| chat/ei.en.txt | 655d35d0896753690d287d6e08e3079831d4b1b3fc18c90f3839844e7e385f14 |
+| download/ei.zip | cf178f15c7ea8c00a4519001de5158b0c15d8fd304b5ccc02a5a3a909f427e05 |
