@@ -154,7 +154,7 @@ Start at **[shinchuljin77/every-idea-retrospectives](https://github.com/shinchul
 
 **공식 주소를 먼저 확인하세요.** 주소창에서 소유자와 저장소 이름을 대조하세요. 무료판은 이 설명서를 포함한 문서 5개, 채팅용 지침 2개, `ei` 폴더를 묶은 `ei.zip`, 줄바꿈 설정 파일 `.gitattributes`로 구성됩니다. 별도 설치 프로그램, 결제, 비밀번호나 API 키를 요구하지 않습니다. 출처 문구를 복사한 사본이 공식판임을 보장하지 않습니다. 허용된 포크와 독자 개발은 존중합니다.
 
-[Fixed source for the files below · 아래 파일의 기준본](https://github.com/shinchuljin77/every-idea-retrospectives/tree/f8502bf4e776ed54c463801905b52f4b800d4a17) · [Report suspected impersonation · 사칭 의심 제보](https://github.com/shinchuljin77/every-idea-retrospectives/issues)
+[Fixed source for the files below · 아래 파일의 기준본](https://github.com/shinchuljin77/every-idea-retrospectives/tree/1b4fec2b8fde4afbb7307246f90914c1a4ea1169) · [Report suspected impersonation · 사칭 의심 제보](https://github.com/shinchuljin77/every-idea-retrospectives/issues)
 
 Compare the extracted files from GitHub's **Download ZIP** before editing. In PowerShell, run the following from the extracted folder. Compare against the official repository, not a checksum supplied by a third party. A match confirms file content only. These files have no separate creator signature.
 
@@ -170,7 +170,7 @@ Get-FileHash -Algorithm SHA256 -LiteralPath .\.gitattributes, .\EXAMPLES.md, .\e
 | EXAMPLES.md | 022bdbb51ec3c9b7ceda146e92f99cf07614abe3d7aab044924c57fcd9213f3f |
 | ei/LICENSE.md | e7f06e6fd04bb3bd88d1a5f51127c57bcf4194d871105a824ddc7f58b1c31352 |
 | ei/NOTICE.md | 7e99dae82eb7d5121d76abab0cefaa1c2b6c88b8309623088bfdea4803307d91 |
-| ei/SKILL.md | 431e86a04df9b819e1d049c7f84f314ed295e43525060c4602fad901ac4e50a0 |
-| chat/ei.ko.txt | 467dff345961b86de6853d75c2b691d1a83b434293b9a5c7a40b979a1328ea13 |
-| chat/ei.en.txt | 32b5d039b0e18968024b1036d97f7f4f96e568092b3356458db59a38b34b848c |
-| download/ei.zip | 6cacbb6946a038e37b275e264ce0ed0ae73b3926503f9a5bbd2544665d49b6bc |
+| ei/SKILL.md | 31a9b1321871795dd018ee3c16b5d7f728a8bef7453102c3323766681a5a7470 |
+| chat/ei.ko.txt | 9d7b7de275d99862dc45cbadae4833176dd120786cf2c63e0a7c7f979279a5e3 |
+| chat/ei.en.txt | 76f6a149d0ce9dec52fc7ef3d89296f8a20cabfd75cbbc3512a2be042f572c6a |
+| download/ei.zip | 9ed8ca250adcd3d673f23667cf2700672c06d1d38e30fd8b8482118ba926e356 |
